@@ -353,6 +353,13 @@ footer a{text-decoration:none}footer a:hover{color:var(--r)}
 #rq blockquote.lg p{font-size:clamp(19px,2.1vw,30px)}
 .us{display:flex;gap:clamp(8px,1vw,14px);overflow-x:auto;scrollbar-width:none;margin:clamp(36px,4vw,60px) calc(var(--pad)*-1) 0;padding:0 var(--pad)}
 .us::-webkit-scrollbar{display:none}
+.us{scroll-behavior:smooth;scroll-snap-type:x proximity}.us figure{scroll-snap-align:start}
+.usw{position:relative}
+.usa{position:absolute;top:calc(50% + clamp(18px,2vw,30px));transform:translateY(-50%);z-index:2;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:#000;font:400 20px/1 "Instrument Sans",sans-serif;cursor:pointer;box-shadow:0 6px 24px #0005;transition:opacity .25s,transform .2s}
+.usa:hover{transform:translateY(-50%) scale(1.06)}
+.usa.p{left:calc(var(--pad) - 10px)}.usa.n{right:calc(var(--pad) - 10px)}
+.usa[disabled]{opacity:0;pointer-events:none}
+@media(hover:none),(max-width:699px){.usa{display:none}}
 .us figure{margin:0;flex:none;height:clamp(240px,34vw,480px)}
 .us img{height:100%;width:auto;display:block}
 .pr div b{font-size:clamp(20px,2vw,26px)}
@@ -402,7 +409,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--r)}
 <h2 class="rv" data-en="Trained in Miami">Formados en Miami</h2>
 <p class="ser rv" style="margin-top:30px" data-en="Our team trained in the United States, across hundreds of weddings and celebrations in South Florida's hotels, gardens and ballrooms, where every detail is held to the highest standard.">Nuestro equipo se formó en Estados Unidos, en cientos de bodas y celebraciones en hoteles, jardines y salones del sur de Florida, donde cada detalle se cuida al máximo.</p>
 <p class="ser rv" style="margin-top:16px" data-en="With that international experience we founded our studio in Colombia, devoted to high-end weddings for couples who want a cinematic, sophisticated eye. And we still travel to the United States.">Con esa experiencia internacional fundamos nuestro estudio en Colombia, dedicado a bodas de alto nivel para parejas que buscan una mirada cinematográfica y sofisticada. Y seguimos viajando a Estados Unidos.</p>
-<div class="us rv" id="us"></div>
+<div class="usw rv"><div class="us" id="us"></div><button type="button" class="usa p" id="usp" aria-label="Fotos anteriores">←</button><button type="button" class="usa n" id="usn" aria-label="Más fotos">→</button></div>
 <div class="pr rv" id="pr"></div>
 </div></section>
 
@@ -522,6 +529,7 @@ function render(){
 pf.innerHTML=PF.map(([f,c],i)=>`<div class="sl${i===pi?' on':''}"><img src="${S('pf-'+i,f)}" data-k="pf-${i}" data-f="${f}" alt="${esc(t(c))}" ${i>1?'loading="lazy"':''} draggable="false"></div>`).join('');
 pth.innerHTML=PF.map(([f],i)=>`<button type="button" aria-label="${i+1}" aria-current="${i===pi}"><img src="${S('pf-'+i,f)}" alt="" loading="lazy"></button>`).join('');
 $('pr').innerHTML=PR.map(([a,b])=>`<div><b>${esc(t(a))}</b><span>${esc(t(b))}</span></div>`).join('');
+{const u=$('us'),st=()=>u.clientWidth*.8,up=()=>{$('usp').disabled=u.scrollLeft<8;$('usn').disabled=u.scrollLeft+u.clientWidth>=u.scrollWidth-8};$('usp').onclick=()=>u.scrollBy({left:-st()});$('usn').onclick=()=>u.scrollBy({left:st()});u.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);setTimeout(up,300);setTimeout(up,2500)}
 $('us').innerHTML=US.map((f,i)=>`<figure><img src="${S('us-'+i,f)}" data-k="us-${i}" data-f="${f}" alt="${LG==='es'?'Boda en Estados Unidos':'Wedding in the United States'}" loading="lazy"></figure>`).join('');
 hs.innerHTML=HS.map(([x,n,d,u,k],i)=>{const[f,o]=x.split('@');return `<a href="${u}" target="_blank" rel="noopener"><div class="ph"><img src="${S('hs-'+i,f)}" data-k="hs-${i}" data-f="${f}" alt="${esc(n)}" loading="lazy" draggable="false"${o?` style="object-position:${o}"`:''}><span class="hk">${esc(t(k))}</span><span class="go">${LG==='es'?'Entrar a la galería':'Enter the gallery'} ↗</span></div><h3>${esc(n)}</h3><p>${esc(t(d))}</p></a>`}).join('');
 rq.innerHTML=RV.map(([q,n,o])=>`<blockquote${t(q).length>300?' class="lg"':''}><span class="st">★★★★★</span><p>“${esc(t(q))}”</p><cite>${esc(n)} <span>· ${o?esc(t(o)):(LG==='es'?'Reseña de Google':'Google review')}</span></cite></blockquote>`).join('');
