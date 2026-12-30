@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Casa Medina</title>
+<meta name="claude:search" content="Sitio web de Casa Medina, casa creativa en Tunja. Una maqueta de arquitectura en 3D se arma y se desarma en exposición, taller, tertulia, editorial y mercado; luego la historia de la familia (la palabra de Enrique Medina Flórez y Juan Medina Roa, el libro a cuatro manos de 2027), las marcas Juan Diego Medina Fotografía, RAW ROOM y Tunja Creative Lab con enlace a su sitio, y los servicios. Página bilingüe español e inglés. Landing page editorial en blanco y negro.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=League+Spartan:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+<style>
+:root{color-scheme:light;--k:#0b0b0b;--w:#fff;--v:#f03a17;--f:#ff0f7b;--c:#1f3bff;--s:#e4e2dd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--w);color:var(--k);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"League Spartan","Futura",sans-serif;margin:0;line-height:.9;letter-spacing:-.035em}
+h2{font-size:clamp(46px,9vw,132px);font-weight:800;text-wrap:balance}
+h2 i,h1 i{font-style:normal;font-weight:200}
+p{margin:0;max-width:58ch}a{color:inherit}
+.band{padding:clamp(72px,11vw,170px) max(4vw,18px)}
+.lead{font:300 clamp(22px,2.7vw,36px)/1.28 Newsreader,Georgia,serif;max-width:27em;text-wrap:pretty}
+.cols{display:grid;gap:clamp(32px,5vw,88px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;border:0;border-bottom:2px solid;background:none;color:inherit;font:600 17px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;padding:0;transition:padding .3s}
+.btn:hover{padding-left:14px}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;margin-top:28px;background:var(--gb,#0b0b0b);color:var(--gc,#fff);font:700 18px "Instrument Sans",sans-serif;text-decoration:none;transition:opacity .3s}.go:hover{opacity:.82}
+.note{font-size:14px;opacity:.72}
+:focus-visible{outline:2px solid var(--v);outline-offset:4px}
+@media(min-width:860px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:9;height:56px;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:0 max(4vw,18px);background:var(--nb,#fff);color:var(--nf,#0b0b0b);transition:background .5s,color .5s}
+nav a{text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav>a{font:800 20px "League Spartan",sans-serif;letter-spacing:-.03em}nav div{display:flex;align-items:center;gap:clamp(14px,2.6vw,34px)}
+nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;background:none;color:inherit;font:700 13px "Instrument Sans",sans-serif;letter-spacing:.06em;cursor:pointer;transition:background .3s,color .3s}nav button:hover{background:var(--nf,#0b0b0b);color:var(--nb,#fff)}
+[data-s=jdm]{--nb:#0b0b0b;--nf:#fff}[data-s=raw]{--nb:#ff0f7b;--nf:#0b0b0b}[data-s=tcl]{--nb:#e4e2dd}[data-s=tocar]{--nb:#0b0b0b;--nf:#fff}
+#casa{position:relative;height:100svh;min-height:640px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding-top:56px;background:linear-gradient(#fff 45%,#ececea);overflow:hidden}
+#casa h1{font-size:clamp(66px,17.6vw,300px);font-weight:800;padding:clamp(10px,2vw,26px) max(3.4vw,14px) 0;line-height:.78;letter-spacing:-.055em;white-space:nowrap}
+#m3{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#m3:active{cursor:grabbing}
+#casa h1,.uses{position:relative;z-index:1}#casa h1{pointer-events:none}
+.uses{grid-row:3;padding:0 max(4vw,18px) 20px;display:grid;gap:12px}
+#cap{display:grid;align-content:end;min-height:78px;max-width:30em}
+#cap b{font:800 clamp(26px,3.2vw,44px)/1 "League Spartan",sans-serif;letter-spacing:-.03em}
+.tabs{display:flex;overflow-x:auto;border-top:1px solid;scrollbar-width:none}
+.tabs button{flex:1 0 auto;min-height:50px;padding:0 20px 0 0;border:0;background:none;color:var(--k);text-align:left;font:500 16px "Instrument Sans",sans-serif;cursor:pointer;position:relative}
+.tabs button::before{content:"";position:absolute;top:0;left:0;width:0;height:4px;background:var(--v);transition:width .5s}
+.tabs [aria-pressed=true]{font-weight:700}.tabs [aria-pressed=true]::before{width:calc(100% - 20px)}
+</style>
+<nav aria-label="Principal"><a href="#casa">Casa Medina</a><div><a href="#origen" data-en="Origin">Origen</a><a href="#jdm" data-en="Brands">Marcas</a><a href="#tocar" data-en="Contact">Contacto</a><button id="lg" type="button" aria-label="Change language to English">EN</button></div></nav>
+<main>
+<section id="casa" data-nav><h1><i>Casa</i> Medina</h1>
+<canvas id="m3" aria-label="Maqueta de bloques que se transforma según el uso de la casa" data-en-aria="Block model that transforms with each use of the house"></canvas>
+<div class="uses"><div id="cap" aria-live="polite"></div><div class="tabs" id="tabs"></div></div></section>
+
+<section id="idea" class="band" data-nav><div class="cols"><h2 data-en="A house <i>that changes shape</i>">Una casa <i>que cambia de forma</i></h2><div>
+<p class="lead" data-en="Casa Medina is a multidisciplinary space in Tunja. The same pieces can be a studio today, an exhibition hall tomorrow and a table for conversation on Thursday.">Casa Medina es un espacio multidisciplinario en Tunja. Las mismas piezas pueden ser hoy un estudio, mañana una sala de exposición y el jueves una mesa de conversación.</p>
+<p style="margin-top:28px" data-en="Here, businesses that already work every day live alongside projects still finding their shape. Each craft keeps its name and its independence. The house provides the place, the tools and the company.">Aquí conviven empresas que ya trabajan todos los días y proyectos que apenas buscan su forma. Cada oficio conserva su nombre y su independencia. La casa pone el lugar, las herramientas y la compañía.</p>
+<p style="margin-top:18px" data-en="It brings together two family crafts: the word, which comes from the poet grandfather and the historian father, and the image, which the photographer and architect grandson brings.">Junta dos oficios de familia: la palabra, que viene del abuelo poeta y del padre historiador, y la imagen, que trae el nieto fotógrafo y arquitecto.</p></div></div></section>
+
+<style>
+#origen{background:var(--k);color:#fff}
+.yrs{list-style:none;margin:clamp(48px,7vw,110px) 0 0;padding:0}
+.yrs li{display:grid;gap:4px 40px;padding:clamp(20px,2.6vw,36px) 0;border-top:1px solid #ffffff4d}
+.yrs time{font:200 clamp(64px,11vw,168px)/.82 "League Spartan",sans-serif;letter-spacing:-.05em;transition:font-weight .5s}
+.yrs li:hover time{font-weight:800}
+.yrs h3{font-size:clamp(24px,2.6vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin-bottom:10px}
+.yrs em{font-family:Newsreader,serif;font-size:1.08em}
+#origen .pe{margin:0;max-width:300px}#origen .pe img{width:100%;height:auto;display:block}#origen figcaption{font-size:13px;opacity:.6;margin-top:10px}
+.yrs .tag{font:500 14px "Instrument Sans",sans-serif;letter-spacing:0;color:var(--v);vertical-align:middle;margin-left:12px;white-space:nowrap}
+@media(min-width:860px){.yrs li{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end}}
+</style>
+<section id="origen" class="band" data-nav style="--nb:#0b0b0b"><div class="cols"><h2 data-en="Before the image <i>came the word</i>">Antes de la imagen <i>fue la palabra</i></h2>
+<p class="lead" data-en="The name comes from a house of letters. A lawyer great-grandfather, a poet grandfather who taught himself by reading and a historian father who teaches people to read the city and its images. The camera arrived in a house that already knew how to look.">El apellido viene de una casa de letras. Un bisabuelo abogado, un abuelo poeta que se formó leyendo y un padre historiador que enseña a leer la ciudad y sus imágenes. La cámara llegó a una casa que ya sabía mirar.</p>
+<figure class="pe"><img src="img/enrique.jpg" alt="Enrique Medina Flórez" width="340" height="440" loading="lazy"><figcaption>Enrique Medina Flórez</figcaption></figure></div>
+<ol class="yrs" id="yrs"></ol><p class="note" style="margin-top:26px;max-width:70ch" data-en="Dates and positions taken from the Academia Boyacense de Historia, the journal Quaestiones Disputatae of the Universidad Santo Tomás in Tunja, Credencial Historia and the Enrique Medina Flórez Journalism Prize.">Fechas y cargos tomados de la Academia Boyacense de Historia, la revista Quaestiones Disputatae de la Universidad Santo Tomás de Tunja, Credencial Historia y el Premio de Periodismo Enrique Medina Flórez.</p></section>
+
+<style>
+#leer{background:#fff}#leer .cols{align-items:start}
+#leer .bk{display:block;margin-top:clamp(28px,4vw,56px);font:200 clamp(38px,5.4vw,80px)/.9 "League Spartan",sans-serif;letter-spacing:-.04em}
+#leer .pt{margin:clamp(28px,4vw,56px) 0 0;max-width:340px}#leer .pt img{width:100%;height:auto;display:block}#leer figcaption{font-size:13px;opacity:.72;margin-top:10px}
+#leer .bk span{display:block;font:500 15px "Instrument Sans",sans-serif;letter-spacing:0;margin-top:12px;opacity:.72}
+</style>
+<section id="leer" class="band" data-nav><div class="cols"><div><h2 data-en="Reading <i>an image</i>">Leer <i>una imagen</i></h2><figure class="pt"><img src="img/juan.jpg" alt="Juan Medina Roa" width="900" height="1200" loading="lazy"><figcaption>Juan Medina Roa</figcaption></figure></div><div>
+<p class="lead" data-en="Before taking a photo, this house asks what it says. Juan Medina Roa, historian and communicator, brings semiotics, image theory and the history of Tunja to Casa Medina.">Antes de hacer una foto, en esta casa se pregunta qué dice. Juan Medina Roa, historiador y comunicador, trae a Casa Medina la semiótica, la teoría de la imagen y la historia de Tunja.</p>
+<p style="margin-top:22px" data-en="He is the author of <em>Tunja desde 1900</em> and <em>Fantasmas de Tunja</em>, studies the city through architecture at the Universidad Santo Tomás in Tunja and is a member of the Academia Boyacense de Historia. He has taught courses such as <em>Historia de la tecnología: una mirada crítica</em>. His conversations go from signs to general culture, and they will be the basis of the talks, workshops and publishing of the house.">Es autor de <em>Tunja desde 1900</em> y <em>Fantasmas de Tunja</em>, investiga la ciudad desde la arquitectura en la Universidad Santo Tomás de Tunja y es miembro de la Academia Boyacense de Historia. Ha dictado ciclos como <em>Historia de la tecnología: una mirada crítica</em>. Sus conversaciones van de los signos a la cultura general, y serán la base de las tertulias, los talleres y la editorial de la casa.</p>
+<ul class="ls" data-en="<li>History of Tunja and Boyacá</li><li>Semiotics and image theory</li><li>General culture, around a table</li>"><li>Historia de Tunja y Boyacá</li><li>Semiótica y teoría de la imagen</li><li>Cultura general, alrededor de una mesa</li></ul>
+<p class="note" style="margin-top:18px" data-en="Father of Juan Diego. Son of Enrique Medina Flórez.">Padre de Juan Diego. Hijo de Enrique Medina Flórez.</p></div></div></section>
+
+<style>
+#jdm{background:#0b0b0b;color:#fff;padding:0}
+.jh{position:relative;margin:0;height:min(94svh,1000px);min-height:520px;overflow:hidden;background:#0b0b0b}
+.jh>img{width:100%;height:100%;object-fit:cover;object-position:64% 52%;display:block;opacity:0;transform:scale(1.12);transition:transform 2.6s cubic-bezier(.2,.7,.2,1),opacity 1.4s ease}
+.jh.on>img{opacity:1;transform:none}
+.jh::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0bdd 0,#0b0b0b70 38%,transparent 64%);pointer-events:none}
+.jc{position:absolute;z-index:1;left:max(4vw,18px);right:max(4vw,18px);bottom:clamp(28px,6vw,80px);display:grid;gap:clamp(18px,2.4vw,30px);max-width:640px}
+.jc img{width:min(460px,78vw);height:auto;display:block;filter:invert(1);mix-blend-mode:screen}
+.jt{display:grid;gap:clamp(32px,5vw,88px);padding:clamp(72px,10vw,150px) max(4vw,18px) clamp(48px,6vw,90px)}
+@media(min-width:860px){.jt{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.jt h2{font-size:clamp(46px,7.4vw,112px)}.jt .ls li{border-color:#ffffff59}.jt .btn{margin-top:26px}
+.jg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(8px,1.1vw,16px);padding:0 max(4vw,18px) clamp(72px,10vw,150px)}
+.jg figure{margin:0;position:relative;overflow:hidden;height:clamp(300px,40vw,640px);opacity:0;transform:translateY(48px);transition:opacity 1s ease,transform 1.3s cubic-bezier(.2,.7,.2,1)}
+.jg figure.on{opacity:1;transform:none}.jg .w{grid-column:span 7}.jg .n{grid-column:span 5}
+.jg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter .6s}
+@media(hover:hover){.jg:hover img{filter:brightness(.42) grayscale(.7)}.jg figure:hover img{filter:none;transform:scale(1.035)}}
+.jg figcaption{position:absolute;left:14px;bottom:12px;font:500 12px/1.2 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 1px 8px #000b}
+@media(max-width:859px){.jg .w,.jg .n{grid-column:span 12}.jg figure{height:auto;aspect-ratio:4/3}}
+</style>
+<section id="jdm" data-nav>
+<figure class="jh" id="jh"><img src="img/jdm-espiral.jpg" alt="Novios vistos desde lo alto de una escalera en espiral" width="2400" height="1600"><div class="jc"><img src="img/jdm.png" alt="Juan Diego Medina Fotografía" width="900" height="363"><p class="lead" data-en="Weddings and celebrations through the eye of an architect: clean lines, intentional light and a cinematic pulse.">Bodas y celebraciones con mirada de arquitecto: líneas limpias, luz con intención y pulso cinematográfico.</p></div></figure>
+<div class="jt"><h2 data-en="Light, line <i>and memory</i>">Luz, línea <i>y memoria</i></h2><div>
+<p style="font-size:19px" data-en="I was training as an architect when photography captured me, and architecture left me a way of seeing: line, light and space. I became a photographer of high-end weddings and events in Miami, and today I lead a group of creatives who work under my creative direction, in Colombia and the United States.">Me estaba formando como arquitecto cuando la fotografía me cautivó, y de la arquitectura me quedó la manera de mirar: la línea, la luz y el espacio. Me formé como fotógrafo de bodas y eventos de alto nivel en Miami, y hoy dirijo un grupo de creativos que trabajan bajo mi dirección creativa, en Colombia y Estados Unidos.</p>
+<p class="note" style="margin-top:14px" data-en="Juan Diego Medina, creative director">Juan Diego Medina, director creativo</p>
+<ul class="ls" data-en="<li>Sneak peek in 48 hours</li><li>Private online gallery</li><li>Leather-bound editorial albums</li><li>Boyacá, Bogotá, destinations in Colombia and the United States</li>"><li>Adelanto de fotos en 48 horas</li><li>Galería privada en línea</li><li>Álbumes editoriales en cuero</li><li>Boyacá, Bogotá, destinos en Colombia y Estados Unidos</li></ul>
+<a class="go" style="--gb:#fff;--gc:#0b0b0b" href="https://juandiegomedinafotografia.com/" data-en="Go to the photography site">Ir al sitio de fotografía</a></div></div>
+<div class="jg"><figure class="w"><img src="img/jdm-baile.jpg" alt="Primer baile bajo una palapa con humo y luces" width="1800" height="1200" loading="lazy" style="object-position:56% 50%"><figcaption data-en="01 · First dance">01 · Primer baile</figcaption></figure><figure class="n"><img src="img/jdm-caballo.jpg" alt="Novia a caballo bajo una cúpula de hierro, de noche" width="1600" height="1067" loading="lazy" style="object-position:47% 60%"><figcaption data-en="02 · Night portrait">02 · Retrato de noche</figcaption></figure><figure class="n"><img src="img/boda-velo.jpg" alt="Novia con velo de encaje" width="2200" height="1466" loading="lazy" style="object-position:58% 40%"><figcaption data-en="03 · Getting ready">03 · Preparación</figcaption></figure><figure class="w"><img src="img/jdm-calle.jpg" alt="Novios en una puerta mientras una mujer espera en la esquina" width="1800" height="1200" loading="lazy"><figcaption data-en="04 · The street tells it too">04 · La calle también cuenta</figcaption></figure></div>
+</section>
+
+<style>
+#raw{background:var(--f);color:var(--k)}
+#dots{display:block;width:100%;height:clamp(300px,46vw,680px);touch-action:pan-y}
+#raw .cols{margin-top:clamp(28px,4vw,60px)}
+.ba{position:relative;margin-top:clamp(48px,7vw,110px);aspect-ratio:3/2;max-height:84svh;width:100%;overflow:hidden;background:#0b0b0b;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ba .rw{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.ba .hd::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--f);border:2px solid #fff;box-shadow:0 4px 18px #0006}
+.ba .bl{position:absolute;top:16px;z-index:1;font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.14em;color:#fff;background:#0b0b0b99;padding:7px 10px;pointer-events:none}
+.ba .l{left:16px}.ba .r{right:16px}
+.ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2}
+.fig{display:flex;gap:clamp(24px,5vw,72px);flex-wrap:wrap}.fig b{display:block;font:800 clamp(52px,7vw,104px)/.85 "League Spartan",sans-serif;letter-spacing:-.05em}
+.ls{list-style:none;margin:26px 0 0;padding:0}.ls li{padding:12px 0;border-top:2px solid;font-weight:600}
+</style>
+<section id="raw" class="band" data-nav><h2 style="position:absolute;clip-path:inset(50%)">RAW ROOM</h2><canvas id="dots" role="img" aria-label="RAW ROOM, escrito con un punto por cada foto final" data-en-aria="RAW ROOM, written with one dot for each final photo"></canvas>
+<div class="cols"><div><div class="fig" data-en="<div><b>23,042</b>final photos</div><div><b>77</b>galleries</div>"><div><b>23.042</b>fotos finales</div><div><b>77</b>galerías</div></div><p class="note" style="margin-top:16px;opacity:1" data-en="For studios in the United States, October to December 2026. Each dot above is one of those photos: touch them.">Para estudios de Estados Unidos, de octubre a diciembre de 2026. Cada punto de arriba es una de esas fotos: tócalas.</p></div>
+<div><p class="lead" style="font-weight:400" data-en="We are a post-production studio built for high-volume workflows, serving photography studios mainly in the United States.">Somos un estudio de posproducción especializado en flujos grandes de trabajo, al servicio de estudios de fotografía, sobre todo en Estados Unidos.</p>
+<p style="margin-top:22px" data-en="In three months we edited 77 galleries with 23,042 final photos. International studios trust our judgment, our editing and our curation: they hand us the culling, color and final look of their galleries, in their style and under their brand. Their clients receive a flawless gallery and never see who made it.">En tres meses editamos 77 galerías con 23.042 fotos finales. Estudios internacionales confían en nuestro criterio, nuestra edición y nuestra curaduría: nos delegan la selección, el color y la estética final de sus galerías, con su estilo y bajo su marca. Su cliente recibe una galería impecable y nunca ve quién la hizo.</p>
+<ul class="ls" data-en="<li>Curation and culling</li><li>Color and final look in the style of each studio</li><li>High volume: weddings, events and Bar and Bat Mitzvahs</li><li>AI with human supervision and judgment</li><li>White label and confidentiality</li>"><li>Curaduría y selección</li><li>Color y estética final con el estilo de cada estudio</li><li>Volumen alto: bodas, eventos y Bar y Bat Mitzvahs</li><li>Usamos IA con supervisión y criterio humano</li><li>Marca blanca y confidencialidad</li></ul>
+<a class="go" href="https://juandiegomedinafotografia.com/rawroom/" data-en="Go to RAW ROOM">Ir a RAW ROOM</a></div></div>
+<div class="ba" id="ba" style="--p:50%"><img class="ed" src="img/ba-editada.jpg" alt="Foto editada por RAW ROOM" width="1800" height="1200" loading="lazy"><img class="rw" src="img/ba-raw.jpg" alt="La misma foto con el color aplanado" width="1800" height="1200" loading="lazy"><span class="bl l" data-en="Flat">Plana</span><span class="bl r" data-en="Edited">Editada</span><i class="hd" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar la foto plana con la editada" data-en-aria="Compare the flat photo with the edited one"></div>
+<p class="note" style="margin-top:14px;opacity:1" data-en="Drag to compare. The flat version is a simulation made from the finished photo.">Desliza para comparar. La versión plana es una simulación hecha a partir de la foto terminada.</p></section>
+
+<style>
+#tcl{background:var(--s)}#tcl .cols{align-items:center}
+#ap{width:100%;aspect-ratio:1;display:block;max-height:760px}
+#tcl img{width:clamp(130px,17vw,220px);height:auto;mix-blend-mode:multiply;display:block;margin-bottom:34px}
+input[type=range]{width:100%;height:44px;margin:0;appearance:none;background:none;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--k)}input[type=range]::-moz-range-track{height:2px;background:var(--k)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:26px;height:26px;margin-top:-12px;background:var(--c);border:0;border-radius:50%}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;background:var(--c);border:0;border-radius:50%}
+.fs{display:flex;justify-content:space-between;font-weight:600}
+</style>
+<section id="tcl" class="band" data-nav><div class="cols"><div><img src="img/tcl.png" alt="TCL" width="560" height="627"><h2 style="font-size:clamp(42px,5.6vw,84px)">Tunja <i>Creative Lab</i></h2>
+<p class="lead" style="margin-top:26px" data-en="Images and content for brands with something to say.">Imagen y contenido para marcas que tienen algo que decir.</p>
+<p style="margin-top:20px" data-en="Product photography, Reels, personal branding, identity, and corporate and social events in Boyacá.">Foto de producto, Reels, marca personal, identidad y eventos corporativos y sociales en Boyacá.</p>
+<a class="go" href="https://juandiegomedinafotografia.com/tcl/" data-en="Go to Tunja Creative Lab">Ir a Tunja Creative Lab</a></div>
+<div><svg id="ap" viewBox="0 0 600 600" role="img" aria-label="Diafragma que se abre sobre una foto de Tunja Creative Lab" data-en-aria="Aperture opening over a Tunja Creative Lab photo"></svg>
+<label for="fr" class="fs"><span data-en="Open the aperture">Abre el diafragma</span><span id="fn">f/4</span></label><input id="fr" type="range" min="0" max="100" value="45"></div></div></section>
+
+<style>
+#hacer details{border-top:1px solid}#hacer details:last-child{border-bottom:1px solid}
+#hacer summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:clamp(14px,1.8vw,24px) 0;font:300 clamp(30px,5.4vw,78px)/1 "League Spartan",sans-serif;letter-spacing:-.035em;transition:padding .35s,font-weight .35s}
+#hacer summary::-webkit-details-marker{display:none}#hacer summary:hover,#hacer [open] summary{font-weight:800}#hacer summary:hover{padding-left:12px}
+#hacer summary span{font:500 15px "Instrument Sans",sans-serif;letter-spacing:0;white-space:nowrap}#hacer summary .new{color:#c12a0c}
+#hacer details p{padding:0 0 30px}#hacer h2{margin-bottom:clamp(36px,5vw,80px)}
+</style>
+<section id="hacer" class="band" data-nav><h2 data-en="What <i>happens here</i>">Lo que <i>se hace aquí</i></h2><div id="sv"></div></section>
+
+<style>
+#tocar{background:var(--k);color:#fff}
+#go{margin-top:clamp(36px,5vw,72px)}#go a,#go div{display:grid;gap:2px 40px;padding:20px 0;border-top:1px solid #ffffff4d;text-decoration:none;align-items:baseline}
+#go b{font:700 clamp(28px,4.2vw,60px)/1 "League Spartan",sans-serif;letter-spacing:-.035em;transition:color .3s}#go>*:hover b{color:var(--h)}
+@media(min-width:860px){#go a,#go div{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+footer{background:var(--k);color:#fff;padding:0 max(4vw,18px) 34px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+</style>
+<section id="tocar" class="band" data-nav><h2 data-en="The door <i>is open</i>">La puerta <i>está abierta</i></h2><div id="go"></div></section></main>
+<footer style="align-items:end"><span>Casa Medina Group<br>Tunja, Boyacá, Colombia</span><img src="img/casa-medina.png" alt="Casa Medina, Creative Holding" width="150" height="88"></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),PI=Math.PI;
+// textos
+let LG='es';
+const YR={es:[['1923','Enrique Medina Flórez','El abuelo nace en Tunja un 24 de diciembre. Es hijo de Luis Medina Ramírez, abogado y hombre culto. No pasa por la universidad: aprende leyendo y decía, en broma, que se había graduado en "la universidad del bosque", el Bosque de la República.'],
+['1951','Norte de luceros','Publica su primer libro de versos. Enseña literatura e historia en el Colegio de Boyacá y, de 1970 a 1990, en la Universidad Pedagógica y Tecnológica de Colombia. Llegará a escribir nueve libros.'],
+['1992','La memoria de una ciudad','Poeta, escritor, periodista y profesor, es nombrado Secretario Perpetuo de la Academia Boyacense de Historia y es miembro fundador de la Academia Boyacense de la Lengua. Escribe <em>Los desvelos del búho</em>, <em>La ciudad y los sueños</em> y <em>Ensayos y utopías</em>.'],
+['2009','Juan Medina Roa','El hijo historiador. Autor de <em>Tunja desde 1900</em> y <em>Fantasmas de Tunja</em>, comunicador y estudioso de la semiótica y la teoría de la imagen. En 2009 publica <em>Tunja, ciudad que emerge</em> en Credencial Historia. Investiga en el grupo Temas de Arquitectura de la Universidad Santo Tomás de Tunja y es miembro de la Academia Boyacense de Historia, como su padre.'],
+['2013','Un nombre que se queda','Enrique muere en Tunja en abril. Hoy un premio regional de periodismo lleva su nombre, y su hijo Juan sigue enseñando a leer la ciudad.'],
+['2026','El nieto trae la cámara','Juan Diego Medina estudió arquitectura, hizo carrera como fotógrafo en Miami y volvió a Tunja. Abre su estudio, luego Tunja Creative Lab y RAW ROOM.'],
+['2027','Un libro a cuatro manos','Tunja o Boyacá, contada con el texto de Juan Medina Roa y la imagen de Juan Diego Medina. La idea está tomando forma y buscamos con quién financiarla.','En proyecto'],
+['2027','Casa Medina','Todo eso busca un mismo techo: la palabra, la imagen y la mesa donde se conversan.']],
+en:[['1923','Enrique Medina Flórez','The grandfather is born in Tunja on December 24. He is the son of Luis Medina Ramírez, a lawyer and a cultured man. He never goes to university: he learns by reading, and he liked to joke that he had graduated from "the university of the forest", the Bosque de la República.'],
+['1951','Norte de luceros','He publishes his first book of poems. He teaches literature and history at the Colegio de Boyacá and, from 1970 to 1990, at the Universidad Pedagógica y Tecnológica de Colombia. He will go on to write nine books.'],
+['1992','The memory of a city','Poet, writer, journalist and teacher, he is named Permanent Secretary of the Academia Boyacense de Historia and is a founding member of the Academia Boyacense de la Lengua. He writes <em>Los desvelos del búho</em>, <em>La ciudad y los sueños</em> and <em>Ensayos y utopías</em>.'],
+['2009','Juan Medina Roa','The historian son. Author of <em>Tunja desde 1900</em> and <em>Fantasmas de Tunja</em>, a communicator and a student of semiotics and image theory. In 2009 he publishes <em>Tunja, ciudad que emerge</em> in Credencial Historia. He is a researcher in the Temas de Arquitectura group at the Universidad Santo Tomás in Tunja and a member of the Academia Boyacense de Historia, like his father.'],
+['2013','A name that stays','Enrique dies in Tunja in April. Today a regional journalism prize bears his name, and his son Juan still teaches people to read the city.'],
+['2026','The grandson brings the camera','Juan Diego Medina studied architecture, built a career as a photographer in Miami and came back to Tunja. He opens his studio, then Tunja Creative Lab and RAW ROOM.'],
+['2027','A book by father and son','Tunja or Boyacá, told through the words of Juan Medina Roa and the images of Juan Diego Medina. The idea is taking shape and we are looking for funding.','In the works'],
+['2027','Casa Medina','All of it is looking for one roof: the word, the image and the table where they meet.']]};
+const rY=()=>{$('yrs').innerHTML=YR[LG].map(r=>`<li><time>${r[0]}</time><div><h3>${r[1]}${r[3]?`<span class="tag">${r[3]}</span>`:''}</h3><p>${r[2]}</p></div></li>`).join('')};
+const SV={es:[['Fotografía editorial',1,'Bodas, quinceañeras, retratos y celebraciones, con preboda y cobertura completa. Juan Diego Medina Fotografía.'],['Posproducción',1,'Curaduría, selección, color y estética final para estudios de fotografía, en marca blanca. RAW ROOM.'],['Contenido de marca',1,'Producto, Reels, identidad y eventos corporativos. Tunja Creative Lab.'],['Álbumes',1,'Libros en cuero de 31 × 41 cm, diseñados pliego a pliego.'],['Obra y catálogo',0,'Para artistas: fotografía de obra, página web y un lugar donde exhibir.'],['Exposiciones',0,'Muestras permanentes y convocatorias abiertas, como una de fotografía callejera.'],['Talleres y tertulias',0,'Fotografía y revelado digital con Juan Diego Medina. Historia, semiótica y teoría de la imagen con Juan Medina Roa. Todo alrededor de una mesa.'],['Editorial y pódcast',0,'Un libro sobre Tunja o Boyacá con texto de Juan Medina Roa e imagen de Juan Diego Medina, el archivo de la familia y conversaciones sobre la memoria de la región.']],
+en:[['Editorial photography',1,'Weddings, quinceañeras, portraits and celebrations, with engagement sessions and full coverage. Juan Diego Medina Fotografía.'],['Post-production',1,'Curation, culling, color and final look for photography studios, white label. RAW ROOM.'],['Brand content',1,'Product, Reels, identity and corporate events. Tunja Creative Lab.'],['Albums',1,'Leather-bound books, 31 × 41 cm, designed spread by spread.'],['Artwork and catalog',0,'For artists: artwork photography, a website and a place to exhibit.'],['Exhibitions',0,'Permanent shows and open calls, such as one for street photography.'],['Workshops and talks',0,'Photography and digital editing with Juan Diego Medina. History, semiotics and image theory with Juan Medina Roa. All around one table.'],['Publishing and podcast',0,'A book on Tunja or Boyacá with text by Juan Medina Roa and images by Juan Diego Medina, the family archive and conversations about the memory of the region.']]};
+const rS=()=>{const A=LG=='en'?['Active','In the works']:['Activo','En proyecto'];$('sv').innerHTML=SV[LG].map((s,i)=>`<details${i?'':' open'}><summary>${s[0]}<span class="${s[1]?'':'new'}">${s[1]?A[0]:A[1]}</span></summary><p>${s[2]}</p></details>`).join('')};
+const GO={es:[['Me caso o celebro algo','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['Tengo un estudio de fotografía','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['Tengo una marca o empresa','Tunja Creative Lab','#8fa0ff','https://juandiegomedinafotografia.com/tcl/'],['Tengo una obra o una idea','WhatsApp 322 627 4208','#ff6a48','https://wa.me/573226274208']],
+en:[['I am getting married or celebrating','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['I run a photography studio','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['I have a brand or a company','Tunja Creative Lab','#8fa0ff','https://juandiegomedinafotografia.com/tcl/'],['I have a work of art or an idea','WhatsApp +57 322 627 4208','#ff6a48','https://wa.me/573226274208']]};
+const rG=()=>{$('go').innerHTML=GO[LG].map(g=>g[3]?`<a href="${g[3]}" style="--h:${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></a>`:`<div style="--h:${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></div>`).join('')};
+// barra según la marca
+const NV=document.querySelector('nav'),SC=[...document.querySelectorAll('[data-nav]')],CL={origen:'jdm',jdm:'jdm',raw:'raw',tcl:'tcl',tocar:'tocar'},nb=()=>{const e=SC.filter(x=>x.getBoundingClientRect().top<=57).pop();NV.dataset.s=e&&CL[e.id]||''};addEventListener('scroll',nb,{passive:true});nb();
+const seen=(el,f)=>{const o=new IntersectionObserver(e=>f(e[0].isIntersecting));o.observe(el)};
+// maqueta: 16 piezas, seis usos
+const A=.61,U=[
+['Casa','Dieciséis piezas. Un techo. Todo lo demás se puede mover.',i=>i<12?[[(i%3-1)*2,1+2*(i/3%2|0)+0,(i<6?-1:1)],[1.95,1.95,1.95],[0,0,0]]:[[(i%2?1.55:-1.55),4.78,i<14?1.06:-1.06],[3.04,.14,2.66],[i<14?A:-A,0,0]],7],
+['Exposición','Una muestra permanente. Una convocatoria de fotografía callejera.',i=>{if(i<12){const r=i/4|0,c=i%4;return[[-3.6+c*2.4,1.35,-2.6+r*2.6],[2.1,2.7,.12],[0,(r+c)%2?0:PI/2,0]]}const k=i-12;return[[-2.4+k*1.6,.5,k%2?1.3:-1.3],[.6,1,.6],[0,0,0]]},6],
+['Taller','Fotografía, revelado digital y teoría de la imagen, en una mesa larga.',i=>i<10?[[-3.2+(i%5)*1.6,.38,i<5?1.9:-1.9],[.66,.76,.66],[0,0,0]]:i<12?[[i%2?2.4:-2.4,.7,0],[.2,1.4,1.5],[0,0,0]]:[[-2.88+(i-12)*1.92,1.47,0],[1.9,.12,2.1],[0,0,0]],3],
+['Tertulia','Historia, semiótica y memoria con Juan Medina Roa. Un jueves cualquiera, con micrófono abierto.',i=>{if(i<12){const o=i<5,n=o?5:7,k=o?i:i-5,a=-PI*.08+PI*1.16*k/(n-1),r=o?2.7:4.1,h=o?.5:1.1;return[[Math.cos(a)*r,h/2,-Math.sin(a)*r+1],[1.35,h,1],[0,a+PI/2,0]]}const k=i-12;return[[(k%2?.62:-.62),.09,(k<2?.62:-.62)+1],[1.2,.18,1.2],[0,0,0]]},13],
+['Editorial','Un libro a cuatro manos: el texto del padre, la imagen del hijo. Y el archivo de la familia.',i=>{if(i<12){const h=[3,2.6,3.4,2.4,3.1,2.8,3.5,2.5,3.2,2.7,3,2.9][i],l=i===11;return[[-3.4+i*.5+(l?.62:0),h/2-(l?.08:0),0],[.42,h,2.3],[0,0,l?.3:0]]}const k=i-12;return[[3.9,.2+k*.36,.1],[2.1,.32,2.7],[0,[0,.2,-.12,.35][k],0]]},6],
+['Mercado','Libros, obra, diseño y flores de temporada.',i=>{const X=k=>k%2?2.1:-2.1,Z=k=>k<2?-1.7:1.7;if(i<4)return[[X(i),.5,Z(i)],[2.4,1,1],[0,0,0]];if(i<12){const k=(i-4)>>1;return[[X(k)+(i%2?1.35:-1.35),1.45,Z(k)-.7],[.1,2.9,.1],[0,0,0]]}const k=i-12;return[[X(k),2.85,Z(k)],[3,.1,2],[.24,0,0]]},14]];
+const UE=[['House','Sixteen pieces. One roof. Everything else can move.'],['Exhibition','A permanent show. An open call for street photography.'],['Workshop','Photography, digital editing and image theory, around a long table.'],['Talk','History, semiotics and memory with Juan Medina Roa. Any Thursday, with an open mic.'],['Publishing','A book by father and son: the words of the father, the images of the son. And the family archive.'],['Market','Books, artwork, design and seasonal flowers.']];
+$('tabs').innerHTML=U.map(u=>`<button>${u[0]}</button>`).join('');const B=[...$('tabs').children];let cur=0,t0=-1e9,auto=!calm,setUse;
+const show=n=>{B.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));const T=LG=='en'?UE:U;$('cap').innerHTML=`<b>${T[n][0]}</b><span>${T[n][1]}</span>`;if(setUse)setUse(n);cur=n};
+B.forEach((b,i)=>b.onclick=()=>{auto=false;show(i)});
+const mk=(cv,cam,ex)=>{const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(2,devicePixelRatio));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.outputEncoding=THREE.sRGBEncoding;const S=new THREE.Scene(),L=new THREE.DirectionalLight(0xffffff,ex);L.castShadow=true;L.shadow.mapSize.set(2048,2048);Object.assign(L.shadow.camera,{left:-10,right:10,top:10,bottom:-10,far:50});L.shadow.bias=-.0006;L.shadow.normalBias=.03;S.add(L,L.target);return{R,S,L,cam}};
+try{
+ const cv=$('m3'),cam=new THREE.OrthographicCamera(-5,5,5,-5,.1,80),{R,S,L}=mk(cv,cam,.78);S.add(new THREE.AmbientLight(0xffffff,.42));L.position.set(-7,11,6);
+ const G=new THREE.BoxGeometry(1,1,1),EG=new THREE.EdgesGeometry(G),wm=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1}),lm=new THREE.LineBasicMaterial({color:0x0b0b0b});
+ const gr=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.ShadowMaterial({opacity:.2}));gr.rotation.x=-PI/2;gr.receiveShadow=true;S.add(gr);
+ const P=Array.from({length:16},()=>{const m=new THREE.Mesh(G,wm.clone());m.castShadow=m.receiveShadow=true;m.add(new THREE.LineSegments(EG,lm));S.add(m);return m});
+ const W=new THREE.Color(0xffffff),V=new THREE.Color(0xf03a17).convertSRGBToLinear(),E=new THREE.Euler();
+ const pose=(n,i)=>{const[p,s,r]=U[n][2](i);return{p:new THREE.Vector3(...p),s:new THREE.Vector3(...s),q:new THREE.Quaternion().setFromEuler(new THREE.Euler(...r)),c:i===U[n][3]?V:W}};
+ let from=P.map((_,i)=>pose(0,i)),to=from,az=.72,vis=true,drag=null,vel=.0011;
+ setUse=n=>{from=P.map(m=>({p:m.position.clone(),s:m.scale.clone(),q:m.quaternion.clone(),c:m.material.color.clone()}));to=P.map((_,i)=>pose(n,i));t0=performance.now()};
+ const size=()=>{const w=cv.clientWidth,h=cv.clientHeight,a=w/h,H=Math.max(7.9,5.9/a);cam.left=-H*a;cam.right=H*a;cam.top=H;cam.bottom=-H;cam.updateProjectionMatrix();R.setSize(w,h,false)};
+ const ro=new ResizeObserver(size);ro.observe(cv);size();
+ cv.onpointerdown=e=>{drag=[e.clientX,az]};addEventListener('pointerup',()=>drag=null);addEventListener('pointercancel',()=>drag=null);addEventListener('pointermove',e=>{if(drag)az=drag[1]-(e.clientX-drag[0])*.008});
+ let last=performance.now();
+ const fr=now=>{if(vis){if(auto&&now-last>4600){last=now;show((cur+1)%U.length)}
+  P.forEach((m,i)=>{const k=calm?1:cl((now-t0-i*42)/950),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,a=from[i],b=to[i];m.position.lerpVectors(a.p,b.p,e);m.position.y+=Math.sin(PI*e)*1.5;m.scale.lerpVectors(a.s,b.s,e);THREE.Quaternion.slerp(a.q,b.q,m.quaternion,e);m.material.color.copy(a.c).lerp(b.c,e)});
+  if(!drag&&!calm)az+=vel;cam.position.set(Math.sin(az)*20,15.5,Math.cos(az)*20);cam.lookAt(0,cv.clientWidth<700?1.2:2.7,0);R.render(S,cam)}requestAnimationFrame(fr)};
+ seen(cv,v=>vis=v);requestAnimationFrame(fr);
+}catch(e){console.error(e)}
+// idioma
+const ST=[...document.querySelectorAll('[data-en]')];ST.forEach(e=>e.dataset.es=e.innerHTML);
+const SA=[...document.querySelectorAll('[data-en-aria]')];SA.forEach(e=>e.dataset.esAria=e.getAttribute('aria-label'));
+const setLang=l=>{LG=l;document.documentElement.lang=l;ST.forEach(e=>e.innerHTML=l=='en'?e.dataset.en:e.dataset.es);SA.forEach(e=>e.setAttribute('aria-label',l=='en'?e.dataset.enAria:e.dataset.esAria));rY();rS();rG();B.forEach((b,i)=>b.textContent=(l=='en'?UE:U)[i][0]);show(cur);const g=$('lg');g.textContent=l=='en'?'ES':'EN';g.setAttribute('aria-label',l=='en'?'Cambiar a español':'Change language to English');try{localStorage.setItem('cm-lang',l)}catch(e){}};
+$('lg').onclick=()=>setLang(LG=='en'?'es':'en');
+let L0='es';try{L0=new URLSearchParams(location.search).get('lang')||localStorage.getItem('cm-lang')||(/^es/i.test(navigator.language||'es')?'es':'en')}catch(e){}
+setLang(L0=='en'?'en':'es');
+// un punto por foto
+{const c=$('dots'),x=c.getContext('2d'),N=23042,X=new Float32Array(N),Y=new Float32Array(N),HX=new Float32Array(N),HY=new Float32Array(N);let w,h,d,px=-999,py=-999,on=false,hot=0;
+const lay=()=>{d=Math.min(2,devicePixelRatio);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;const o=document.createElement('canvas');o.width=w;o.height=h;const g=o.getContext('2d',{willReadFrequently:true}),two=w<700,L=two?['RAW','ROOM']:['RAW ROOM'];let s=400;const F=()=>g.font=`900 ${s}px "League Spartan",Arial`;F();s=Math.min(400*w/Math.max(...L.map(t=>g.measureText(t).width)),h/(L.length*.74));F();L.forEach((t,i)=>g.fillText(t,0,h/2+s*.35+(two?(i?s*.38:-s*.38):0)));
+const D=g.getImageData(0,0,w,h).data,I=[];for(let i=0;i<w*h;i++)if(D[i*4+3]>128)I.push(i);if(!I.length)return;const st=I.length/N;for(let i=0;i<N;i++){const q=I[Math.min(I.length-1,(i+Math.random())*st|0)];HX[i]=q%w+Math.random();HY[i]=(q/w|0)+Math.random();if(calm||!X[i]&&!Y[i]){X[i]=calm?HX[i]:Math.random()*w;Y[i]=calm?HY[i]:Math.random()*h}}hot=140};
+const f=()=>{if(on&&hot>0){hot--;x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);x.fillStyle='#0b0b0b';const z=w<700?1.35:Math.max(1.6,w/620),R=w<700?52:90;for(let i=0;i<N;i++){const a=X[i]-px,b=Y[i]-py,q=a*a+b*b;if(q<R*R){const r=Math.sqrt(q)||1,k=(R-r)/r*.35;X[i]+=a*k;Y[i]+=b*k}X[i]+=(HX[i]-X[i])*.075;Y[i]+=(HY[i]-Y[i])*.075;x.fillRect(X[i],Y[i],z,z)}}requestAnimationFrame(f)};
+c.onpointermove=e=>{const r=c.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top;hot=140};c.onpointerdown=c.onpointermove;c.onpointerleave=()=>{px=py=-999;hot=140};
+const ro=new ResizeObserver(lay);const go=()=>{ro.observe(c);lay()};(document.fonts?document.fonts.load('900 80px "League Spartan"').catch(()=>{}):Promise.resolve()).then(go);seen(c,v=>{on=v;hot=Math.max(hot,140)});requestAnimationFrame(f)}
+// JDM: la portada y las fotos aparecen al llegar
+{[$('jh'),...document.querySelectorAll('.jg figure')].forEach((el,i)=>{if(calm||!('IntersectionObserver' in window)){el.classList.add('on');return}const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){el.style.transitionDelay=(i%2?.12:0)+'s';el.classList.add('on');o.disconnect()}},{threshold:.12});o.observe(el)})}
+// RAW contra editada
+{const b=$('ba'),r=b.querySelector('input');let user=false;const s=v=>{b.style.setProperty('--p',v+'%');r.value=v};r.addEventListener('input',()=>{user=true;s(r.value)});if(!calm){let done=false;seen(b,v=>{if(!v||done)return;done=true;const t0=performance.now();const a=n=>{if(user)return;const k=Math.min(1,(n-t0)/2600);s((50+40*Math.sin(k*Math.PI*2)*(1-k)).toFixed(1));if(k<1)requestAnimationFrame(a)};requestAnimationFrame(a)})}}
+// diafragma
+{const s=$('ap');s.innerHTML='<defs><clipPath id="ci"><circle cx="300" cy="300" r="298"/></clipPath></defs><g clip-path="url(#ci)"><image href="img/burger.jpg" width="600" height="600" preserveAspectRatio="xMidYMid slice"/><path id="bl" fill="#1f3bff" fill-rule="evenodd"/><path id="ln" stroke="#e4e2dd" stroke-width="7" fill="none"/></g>';
+const F=['f/22','f/16','f/11','f/8','f/5.6','f/4','f/2.8','f/2','f/1.4'];const set=v=>{const t=v/100,r=26+t*430,a=.35+t*1.15,Q=[0,1,2,3].map(i=>[300+r*Math.cos(a+i*PI/2),300+r*Math.sin(a+i*PI/2)]);$('bl').setAttribute('d','M-10-10H610V610H-10Z M'+Q.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')+'Z');$('ln').setAttribute('d',Q.map((q,i)=>{const n=Q[(i+1)%4],m=900/Math.hypot(n[0]-q[0],n[1]-q[1]);return`M${q[0]} ${q[1]}L${q[0]+(n[0]-q[0])*m} ${q[1]+(n[1]-q[1])*m}`}).join(''));$('fn').textContent=F[Math.min(8,t*9|0)]};
+const f=$('fr');f.oninput=()=>set(f.value);set(45)}
+}</script></body></html>
