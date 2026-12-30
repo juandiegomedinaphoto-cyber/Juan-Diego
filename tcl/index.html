@@ -84,8 +84,24 @@ fieldset{border:0;padding:0;margin:0 0 28px}legend{font-weight:800;font-size:22p
 #contacto .w{position:relative;z-index:1;padding:clamp(90px,14vw,220px) 0 40px;display:grid;gap:26px}#contacto .n{font-weight:900;font-size:clamp(34px,7vw,104px);letter-spacing:-.03em;line-height:1;text-decoration:none;white-space:nowrap}#contacto .n:hover{color:var(--tag)}
 footer{align-items:center;display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:space-between;margin-top:clamp(40px,8vw,110px);font-size:15px}
 </style>
-<section id="contacto"><img src="img/hato.jpg" alt=""><div class="w"><h2>¿Hablamos?</h2><a class="n" href="https://wa.me/573226274208" target="_blank" rel="noopener">322 627 4208</a><p>WhatsApp. Cuéntenos qué vende y qué quiere que la gente sienta al verlo.</p><footer><span>Tunja Creative Lab. Tunja, Boyacá, Colombia</span><a href="https://juandiegomedinafotografia.com/casamedina/" style="display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:inherit;"><span>By Casa Medina Group</span><img src="img/casa-medina.png" alt="Casa Medina, Creative Holding" width="96" height="56" style="width:96px;height:auto;position:static"></a></footer></div></section>
+<section id="contacto"><img src="img/hato.jpg" alt=""><div class="w"><h2>¿Hablamos?</h2><a class="n" href="https://wa.me/573226274208" target="_blank" rel="noopener">322 627 4208</a><p>WhatsApp. Cuéntenos qué vende y qué quiere que la gente sienta al verlo.</p><footer><span>Tunja Creative Lab. Tunja, Boyacá, Colombia</span></footer></div></section>
 </main>
+<!--org--><style>
+/* organigrama de Casa Medina: igual en las cuatro webs */
+.org{position:relative;background:#0b0b0b;color:#fff;padding:56px 18px 60px;font-size:15px;line-height:1.4;text-align:center}
+.org a{display:grid;place-items:center;color:#fff;text-decoration:none;border:0;transition:opacity .25s}.org a:hover{opacity:.65;color:#fff}.org a:focus-visible{outline:2px solid #fff;outline-offset:6px}
+.org img{display:block;position:static;width:auto;height:auto;max-width:100%;object-fit:contain;mix-blend-mode:normal;margin:0}
+.org .top{width:max-content;margin:0 auto;gap:18px}.org .top img{width:132px}
+.org ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);max-width:820px;margin:22px auto 0;padding:26px 0 0;position:relative}
+.org ul::before{content:"";position:absolute;top:0;left:50%;width:1px;height:26px;background:#fff8}
+.org li{position:relative;margin:0;padding:26px clamp(8px,2vw,24px) 0;border:0;display:block}
+.org li::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:#fff8}.org li:first-child::before{left:50%}.org li:last-child::before{right:50%}
+.org li::after{content:"";position:absolute;top:0;left:50%;width:1px;height:26px;background:#fff8}
+.org li a{height:112px;margin-top:14px}.org li img{max-height:58px}.org li:nth-child(2) img{max-height:70px}.org li:last-child img{max-height:88px}
+.org li [aria-current]{position:relative}.org li [aria-current]::after{content:"";position:absolute;bottom:-10px;left:50%;width:28px;height:4px;margin-left:-14px;background:var(--oc)}
+@media(max-width:600px){.org li img{max-height:44px}.org li:nth-child(2) img{max-height:54px}.org li:last-child img{max-height:72px}}
+</style>
+<div role="navigation" class="org" aria-label="Casa Medina Group" style="--oc:#ffd000"><a class="top" href="https://juandiegomedinafotografia.com/casamedina/"><span>By Casa Medina Group</span><img src="img/org-casa.png" alt="Casa Medina, Creative Holding" width="420" height="245"></a><ul><li><a href="https://juandiegomedinafotografia.com/"><img src="img/org-jdm.png" alt="Juan Diego Medina Fotografía" width="480" height="194"></a></li><li><a href="https://juandiegomedinafotografia.com/rawroom/"><img src="img/org-raw.png" alt="RAW ROOM" width="420" height="253"></a></li><li><a href="https://juandiegomedinafotografia.com/tcl/" aria-current="page"><img src="img/org-tcl.png" alt="Tunja Creative Lab" width="278" height="320"></a></li></ul></div><!--/org-->
 <script>{
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const ALT={hato:'Ganadero entre su hato Angus',criador:'Criador con un caballo bayo',angus:'Retrato de un Angus negro',abrazo:'Ganadero abrazando a su caballo',milktaxi:'Trabajadora con el equipo de leche',caballo:'Caballo castaño entre piedras',ternero:'Joven cargando un ternero','angus-campo':'Angus frente a las montañas',burger:'Hamburguesa bañada en salsa sobre piedras rojas',sal:'Sal cayendo sobre la carne en la plancha','taller-fuego':'Grupo alrededor del fuego','taller-pan':'Cocinero cortando pan','taller-mic':'Anfitrión de Bos Burger hablando al público','taller-duo':'Asistentes con delantal del taller'};

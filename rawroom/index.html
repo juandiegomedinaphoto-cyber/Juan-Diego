@@ -20,7 +20,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;heigh
 </style></head><body>
 <style>
 #top{position:relative;min-height:min(100svh,980px);display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
-#ph{position:absolute;inset:0}#ph img{height:100%;object-fit:cover;object-position:58% 50%}#ph i{position:absolute;inset:0;mix-blend-mode:color;background:#4f7fae;opacity:0}
+#ph{position:absolute;inset:0}#ph img{height:100%;object-fit:cover;object-position:36% 50%}#ph i{position:absolute;inset:0;mix-blend-mode:color;background:#4f7fae;opacity:0}
 #top::after{content:"";position:absolute;inset:0;background:linear-gradient(#000c,#0000 32%,#0000 45%,#000e);pointer-events:none}
 #top>.w{position:relative;z-index:1}#nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}#nav img{width:118px}
 #nav div{display:flex;gap:26px;align-items:center}#nav div a:not(.b){text-decoration:none}#nav div a:not(.b):hover{color:var(--p)}#nav .b{min-height:44px;padding:0 20px;font-size:16px}@media(max-width:720px){#nav div a:not(.b){display:none}}
@@ -28,7 +28,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;heigh
 #ed h1{font-size:clamp(46px,8vw,120px)}#ed h1+p{font-size:clamp(17px,1.6vw,21px);margin-top:16px}
 #sl{display:grid;grid-template-columns:1fr 1fr;gap:4px 26px}#sl label{display:flex;justify-content:space-between;font-size:15px;font-weight:600}#res{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:8px}#sc{font-weight:800;font-size:24px;letter-spacing:-.02em}
 </style>
-<main><section id="top"><div id="ph"><img id="im" src="img/capilla.jpg" alt="Bride and groom lit by candles in front of a white chapel at night"><i id="tp"></i></div>
+<main><section id="top"><div id="ph"><img id="im" src="img/jardin.jpg" alt="Couple kissing on a garden bridge while the bride’s veil flies in the light"><i id="tp"></i></div>
 <div class="w" id="nav"><a href="#top" aria-label="RAW ROOM, home"><img src="img/logo.png" alt="RAW ROOM, post-production studio"></a><div><a href="#do">What we do</a><a href="#how">How it works</a><a href="#hours">Your hours</a><a class="b" href="#talk">Talk to us</a></div></div><div></div>
 <div class="w" id="ed"><div><h1 id="h">Fix this photo</h1><p id="hp">We flattened a finished frame. Move the sliders and bring it back.</p></div>
 <div id="sl"><div><label for="ex">Exposure</label><input type="range" id="ex" min="0" max="100" value="18"></div><div><label for="co">Contrast</label><input type="range" id="co" min="0" max="100" value="14"></div><div><label for="sa">Colour</label><input type="range" id="sa" min="0" max="100" value="12"></div><div><label for="wa">Warmth</label><input type="range" id="wa" min="0" max="100" value="16"></div>
@@ -51,7 +51,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;heigh
 #cr{background:#fff;color:#0a0a0a;font-size:15px;padding:12px 18px 40px;max-width:none}
 </style>
 <section id="inv" class="sec"><div class="w g"><h2>You won’t find client logos here</h2><div><p>Studios hire us as part of their team, and that stays between us. Your couples never see our name. We don’t post your galleries or tag your brand.</p><p>RAW files are deleted once you confirm delivery. We can put that in writing before the first upload.</p></div></div></section>
-<div id="strip" tabindex="0" aria-label="Photos edited in-house"><img src="img/luces.jpg" alt="Groom carrying the bride through a field of string lights" loading="lazy"><img src="img/beso.jpg" alt="Couple kissing in backlight" loading="lazy"><img src="img/arco.jpg" alt="Groom turning the bride under an arch" loading="lazy"><img src="img/cabana.jpg" alt="First dance under a palm roof with purple light" loading="lazy"></div><p id="cr">All photos on this page were shot by Juan Diego Medina Fotografía, our sister studio, and edited in this room.</p>
+<div id="strip" tabindex="0" aria-label="Photos edited in-house"><img src="img/luces.jpg" alt="Groom carrying the bride through a field of string lights" loading="lazy"><img src="img/beso.jpg" alt="Couple kissing in backlight" loading="lazy"><img src="img/arco.jpg" alt="Groom turning the bride under an arch" loading="lazy"><img src="img/cabana.jpg" alt="First dance under a palm roof with purple light" loading="lazy"></div><p id="cr">All photos on this page were shot by Juan Diego Medina. The ones in this strip were edited in this room.</p>
 
 <style>
 #how ol{list-style:none;margin:clamp(34px,5vw,70px) 0 0;padding:0;display:grid;gap:40px 34px}@media(min-width:760px){#how ol{grid-template-columns:repeat(2,1fr)}}@media(min-width:1100px){#how ol{grid-template-columns:repeat(4,1fr)}}
@@ -72,7 +72,23 @@ footer{padding:28px 0;font-size:15px}footer .w{align-items:center;display:flex;f
 </style>
 <section id="talk" class="sec"><div class="w"><h2>Send us one real gallery</h2><p style="margin-top:18px">We start with a paid pilot: one event, edited to your style. You decide on volume after you see it.</p><a class="m" href="mailto:juandiegomedinaphoto@gmail.com?subject=RAW%20ROOM%20pilot">juandiegomedinaphoto@gmail.com</a><div style="display:flex;flex-wrap:wrap;gap:12px"><button class="b" id="cp">Copy email</button><a class="b" href="https://wa.me/573226274208" target="_blank" rel="noopener">WhatsApp +57 322 627 4208</a></div>
 <div id="who"><img src="img/retrato.jpg" alt="Juan Diego Medina holding an old camera"><p><b>Juan Diego Medina</b> photographed weddings and events in Miami before opening RAW ROOM in Tunja, Colombia. We work on your clock: same time as New York in winter, one hour behind in summer.</p></div></div></section></main>
-<footer><div class="w"><span>RAW ROOM. Tunja, Colombia</span><a href="https://juandiegomedinafotografia.com/casamedina/" style="display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:inherit;"><span>By Casa Medina Group</span><img src="img/casa-medina.png" alt="Casa Medina, Creative Holding" width="96" height="56" style="width:96px;height:auto;position:static"></a></div></footer>
+<footer><div class="w"><span>RAW ROOM. Tunja, Colombia</span></div></footer>
+<!--org--><style>
+/* organigrama de Casa Medina: igual en las cuatro webs */
+.org{position:relative;background:#0b0b0b;color:#fff;padding:56px 18px 60px;font-size:15px;line-height:1.4;text-align:center}
+.org a{display:grid;place-items:center;color:#fff;text-decoration:none;border:0;transition:opacity .25s}.org a:hover{opacity:.65;color:#fff}.org a:focus-visible{outline:2px solid #fff;outline-offset:6px}
+.org img{display:block;position:static;width:auto;height:auto;max-width:100%;object-fit:contain;mix-blend-mode:normal;margin:0}
+.org .top{width:max-content;margin:0 auto;gap:18px}.org .top img{width:132px}
+.org ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);max-width:820px;margin:22px auto 0;padding:26px 0 0;position:relative}
+.org ul::before{content:"";position:absolute;top:0;left:50%;width:1px;height:26px;background:#fff8}
+.org li{position:relative;margin:0;padding:26px clamp(8px,2vw,24px) 0;border:0;display:block}
+.org li::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:#fff8}.org li:first-child::before{left:50%}.org li:last-child::before{right:50%}
+.org li::after{content:"";position:absolute;top:0;left:50%;width:1px;height:26px;background:#fff8}
+.org li a{height:112px;margin-top:14px}.org li img{max-height:58px}.org li:nth-child(2) img{max-height:70px}.org li:last-child img{max-height:88px}
+.org li [aria-current]{position:relative}.org li [aria-current]::after{content:"";position:absolute;bottom:-10px;left:50%;width:28px;height:4px;margin-left:-14px;background:var(--oc)}
+@media(max-width:600px){.org li img{max-height:44px}.org li:nth-child(2) img{max-height:54px}.org li:last-child img{max-height:72px}}
+</style>
+<div role="navigation" class="org" aria-label="Casa Medina Group" style="--oc:#ff0f7b"><a class="top" href="https://juandiegomedinafotografia.com/casamedina/"><span>By Casa Medina Group</span><img src="img/org-casa.png" alt="Casa Medina, Creative Holding" width="420" height="245"></a><ul><li><a href="https://juandiegomedinafotografia.com/"><img src="img/org-jdm.png" alt="Juan Diego Medina Fotografía" width="480" height="194"></a></li><li><a href="https://juandiegomedinafotografia.com/rawroom/" aria-current="page"><img src="img/org-raw.png" alt="RAW ROOM" width="420" height="253"></a></li><li><a href="https://juandiegomedinafotografia.com/tcl/"><img src="img/org-tcl.png" alt="Tunja Creative Lab" width="278" height="320"></a></li></ul></div><!--/org-->
 <script>{
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,K=['ex','co','sa','wa'],T=[62,58,64,55];let won=0;
 const v=()=>K.map(k=>+$(k).value);
