@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex">
 <title>Casa Medina</title>
 <meta name="claude:search" content="Sitio web de Casa Medina, casa creativa en Tunja. Una maqueta de arquitectura en 3D se arma y se desarma en exposición, taller, tertulia, editorial y mercado; luego la historia de la familia (la palabra de Enrique Medina Flórez y Juan Medina Roa, el libro a cuatro manos de 2027), las marcas Juan Diego Medina Fotografía, RAW ROOM y Tunja Creative Lab con enlace a su sitio, y los servicios. Página bilingüe español e inglés. Landing page editorial en blanco y negro.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=League+Spartan:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=League+Spartan:wght@100..900&family=Rubik:wght@400;500;800;900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
 <style>
 :root{color-scheme:light;--k:#0b0b0b;--w:#fff;--v:#f03a17;--f:#ff0f7b;--c:#1f3bff;--s:#e4e2dd}
 *{box-sizing:border-box;min-width:0}
@@ -31,7 +31,7 @@ nav{position:fixed;inset:0 0 auto;z-index:9;height:56px;display:flex;justify-con
 nav a{text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
 nav>a{font:800 20px "League Spartan",sans-serif;letter-spacing:-.03em}nav div{display:flex;align-items:center;gap:clamp(14px,2.6vw,34px)}
 nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;background:none;color:inherit;font:700 13px "Instrument Sans",sans-serif;letter-spacing:.06em;cursor:pointer;transition:background .3s,color .3s}nav button:hover{background:var(--nf,#0b0b0b);color:var(--nb,#fff)}
-[data-s=jdm]{--nb:#0b0b0b;--nf:#fff}[data-s=raw]{--nb:#ff0f7b;--nf:#0b0b0b}[data-s=tcl]{--nb:#e4e2dd}[data-s=tocar]{--nb:#0b0b0b;--nf:#fff}
+[data-s=jdm]{--nb:#0b0b0b;--nf:#fff}[data-s=raw]{--nb:#ff0f7b;--nf:#0b0b0b}[data-s=tcl]{--nb:#7cc3ee}[data-s=tocar]{--nb:#0b0b0b;--nf:#fff}
 #casa{position:relative;height:100svh;min-height:640px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding-top:56px;background:linear-gradient(#fff 45%,#ececea);overflow:hidden}
 #casa h1{font-size:clamp(66px,17.6vw,300px);font-weight:800;padding:clamp(10px,2vw,26px) max(3.4vw,14px) 0;line-height:.78;letter-spacing:-.055em;white-space:nowrap}
 #m3{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}#m3:active{cursor:grabbing}
@@ -138,21 +138,24 @@ nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;bac
 <p class="note" style="margin-top:14px;opacity:1" data-en="Drag to compare. The flat version is a simulation made from the finished photo.">Desliza para comparar. La versión plana es una simulación hecha a partir de la foto terminada.</p></section>
 
 <style>
-#tcl{background:var(--s)}#tcl .cols{align-items:center}
-#ap{width:100%;aspect-ratio:1;display:block;max-height:760px}
-#tcl img{width:clamp(130px,17vw,220px);height:auto;mix-blend-mode:multiply;display:block;margin-bottom:34px}
-input[type=range]{width:100%;height:44px;margin:0;appearance:none;background:none;cursor:grab}
-input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--k)}input[type=range]::-moz-range-track{height:2px;background:var(--k)}
-input[type=range]::-webkit-slider-thumb{appearance:none;width:26px;height:26px;margin-top:-12px;background:var(--c);border:0;border-radius:50%}
-input[type=range]::-moz-range-thumb{width:26px;height:26px;background:var(--c);border:0;border-radius:50%}
-.fs{display:flex;justify-content:space-between;font-weight:600}
+/* TCL: mismo mundo de su web y su carrusel. Cielo, vaca, arete amarillo, rojo de parrilla. */
+#tcl{background:#7cc3ee;color:#121212;font-family:Rubik,system-ui,sans-serif}
+#tcl img{display:block;width:100%;height:100%;object-fit:cover}
+#tcl h2,#tcl h3{margin:0;font-family:Rubik,system-ui,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.025em;text-wrap:balance}
+#tcl .v{position:relative;height:min(92svh,900px);min-height:560px;overflow:hidden}#tcl .v picture{position:absolute;inset:0}#tcl .v img{object-position:50% 0}
+#tcl .v h2{position:absolute;inset:clamp(76px,6vw,96px) 0 auto;padding:0 14px;text-align:center;font-size:clamp(46px,7vw,124px)}
+#tcl .d{display:grid}#tcl .a{background:#ffd000;padding:clamp(48px,6vw,96px) max(4vw,18px);display:grid;gap:22px;align-content:center;justify-items:start}
+#tcl .a img{width:clamp(96px,9vw,130px);height:auto;mix-blend-mode:multiply}#tcl .a h3{font-size:clamp(40px,5.4vw,84px)}#tcl .a p{margin:0;font-size:19px;max-width:32em}
+#tcl .go{margin-top:8px;border-radius:12px;font-family:inherit;font-weight:800;transition:background .2s}#tcl .go:hover{opacity:1;background:#d9201a}
+#tcl .r{display:grid;grid-template-rows:auto 1fr;background:#d9201a;color:#fff}#tcl .r h3{padding:clamp(28px,3vw,46px);font-size:clamp(34px,3.8vw,60px)}#tcl .r img{height:clamp(320px,44vw,640px)}
+@media(min-width:860px){#tcl .d{grid-template-columns:7fr 5fr}}@media(max-width:700px){#tcl .v img{object-position:40% 100%}#tcl .v h2{font-size:11.4vw;top:68px}}
 </style>
-<section id="tcl" class="band" data-nav><div class="cols"><div><img src="img/tcl.png" alt="TCL" width="560" height="627"><h2 style="font-size:clamp(42px,5.6vw,84px)">Tunja <i>Creative Lab</i></h2>
-<p class="lead" style="margin-top:26px" data-en="Images and content for brands with something to say.">Imagen y contenido para marcas que tienen algo que decir.</p>
-<p style="margin-top:20px" data-en="Product photography, Reels, personal branding, identity, and corporate and social events in Boyacá.">Foto de producto, Reels, marca personal, identidad y eventos corporativos y sociales en Boyacá.</p>
+<section id="tcl" data-nav><div class="v"><picture><source media="(max-width:700px)" srcset="img/holstein.jpg"><img src="img/holsteins.jpg" alt="Dos vacas Holstein mirando a la cámara en un potrero de Boyacá" loading="lazy"></picture><h2 data-en="Make them turn and look">Haga que volteen a mirar</h2></div>
+<div class="d"><div class="a"><img src="img/tcl.png" alt="" width="560" height="627"><h3>Tunja Creative Lab</h3>
+<p data-en="Photo, video and branding for companies in Tunja and Boyacá.">Foto, video y marca para empresas de Tunja y Boyacá.</p>
+<p data-en="Product photography, Reels, personal branding, identity and company events.">Foto de producto, Reels, marca personal, identidad y eventos de empresa.</p>
 <a class="go" href="https://juandiegomedinafotografia.com/tcl/" data-en="Go to Tunja Creative Lab">Ir a Tunja Creative Lab</a></div>
-<div><svg id="ap" viewBox="0 0 600 600" role="img" aria-label="Diafragma que se abre sobre una foto de Tunja Creative Lab" data-en-aria="Aperture opening over a Tunja Creative Lab photo"></svg>
-<label for="fr" class="fs"><span data-en="Open the aperture">Abre el diafragma</span><span id="fn">f/4</span></label><input id="fr" type="range" min="0" max="100" value="45"></div></div></section>
+<div class="r"><h3 data-en="It works on hunger, too.">También funciona con hambre.</h3><img src="img/burger.jpg" alt="Hamburguesa bañada en salsa sobre piedras rojas" loading="lazy"></div></div></section>
 
 <style>
 #hacer details{border-top:1px solid}#hacer details:last-child{border-bottom:1px solid}
@@ -198,8 +201,8 @@ const rY=()=>{$('yrs').innerHTML=YR[LG].map(r=>`<li><time>${r[0]}</time><div><h3
 const SV={es:[['Fotografía editorial',1,'Bodas, quinceañeras, retratos y celebraciones, con preboda y cobertura completa. Juan Diego Medina Fotografía.'],['Posproducción',1,'Curaduría, selección, color y estética final para estudios de fotografía, en marca blanca. RAW ROOM.'],['Contenido de marca',1,'Producto, Reels, identidad y eventos corporativos. Tunja Creative Lab.'],['Álbumes',1,'Libros en cuero de 31 × 41 cm, diseñados pliego a pliego.'],['Obra y catálogo',0,'Para artistas: fotografía de obra, página web y un lugar donde exhibir.'],['Exposiciones',0,'Muestras permanentes y convocatorias abiertas, como una de fotografía callejera.'],['Talleres y tertulias',0,'Fotografía y revelado digital con Juan Diego Medina. Historia, semiótica y teoría de la imagen con Juan Medina Roa. Todo alrededor de una mesa.'],['Editorial y pódcast',0,'Un libro sobre Tunja o Boyacá con texto de Juan Medina Roa e imagen de Juan Diego Medina, el archivo de la familia y conversaciones sobre la memoria de la región.']],
 en:[['Editorial photography',1,'Weddings, quinceañeras, portraits and celebrations, with engagement sessions and full coverage. Juan Diego Medina Fotografía.'],['Post-production',1,'Curation, culling, color and final look for photography studios, white label. RAW ROOM.'],['Brand content',1,'Product, Reels, identity and corporate events. Tunja Creative Lab.'],['Albums',1,'Leather-bound books, 31 × 41 cm, designed spread by spread.'],['Artwork and catalog',0,'For artists: artwork photography, a website and a place to exhibit.'],['Exhibitions',0,'Permanent shows and open calls, such as one for street photography.'],['Workshops and talks',0,'Photography and digital editing with Juan Diego Medina. History, semiotics and image theory with Juan Medina Roa. All around one table.'],['Publishing and podcast',0,'A book on Tunja or Boyacá with text by Juan Medina Roa and images by Juan Diego Medina, the family archive and conversations about the memory of the region.']]};
 const rS=()=>{const A=LG=='en'?['Active','In the works']:['Activo','En proyecto'];$('sv').innerHTML=SV[LG].map((s,i)=>`<details${i?'':' open'}><summary>${s[0]}<span class="${s[1]?'':'new'}">${s[1]?A[0]:A[1]}</span></summary><p>${s[2]}</p></details>`).join('')};
-const GO={es:[['Me caso o celebro algo','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['Tengo un estudio de fotografía','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['Tengo una marca o empresa','Tunja Creative Lab','#8fa0ff','https://juandiegomedinafotografia.com/tcl/'],['Tengo una obra o una idea','WhatsApp 322 627 4208','#ff6a48','https://wa.me/573226274208']],
-en:[['I am getting married or celebrating','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['I run a photography studio','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['I have a brand or a company','Tunja Creative Lab','#8fa0ff','https://juandiegomedinafotografia.com/tcl/'],['I have a work of art or an idea','WhatsApp +57 322 627 4208','#ff6a48','https://wa.me/573226274208']]};
+const GO={es:[['Me caso o celebro algo','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['Tengo un estudio de fotografía','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['Tengo una marca o empresa','Tunja Creative Lab','#ffd000','https://juandiegomedinafotografia.com/tcl/'],['Tengo una obra o una idea','WhatsApp 322 627 4208','#ff6a48','https://wa.me/573226274208']],
+en:[['I am getting married or celebrating','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['I run a photography studio','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['I have a brand or a company','Tunja Creative Lab','#ffd000','https://juandiegomedinafotografia.com/tcl/'],['I have a work of art or an idea','WhatsApp +57 322 627 4208','#ff6a48','https://wa.me/573226274208']]};
 const rG=()=>{$('go').innerHTML=GO[LG].map(g=>g[3]?`<a href="${g[3]}" style="--h:${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></a>`:`<div style="--h:${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></div>`).join('')};
 // barra según la marca
 const NV=document.querySelector('nav'),SC=[...document.querySelectorAll('[data-nav]')],CL={origen:'jdm',jdm:'jdm',raw:'raw',tcl:'tcl',tocar:'tocar'},nb=()=>{const e=SC.filter(x=>x.getBoundingClientRect().top<=57).pop();NV.dataset.s=e&&CL[e.id]||''};addEventListener('scroll',nb,{passive:true});nb();
@@ -253,8 +256,4 @@ const ro=new ResizeObserver(lay);const go=()=>{ro.observe(c);lay()};(document.fo
 {[$('jh'),...document.querySelectorAll('.jg figure')].forEach((el,i)=>{if(calm||!('IntersectionObserver' in window)){el.classList.add('on');return}const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){el.style.transitionDelay=(i%2?.12:0)+'s';el.classList.add('on');o.disconnect()}},{threshold:.12});o.observe(el)})}
 // RAW contra editada
 {const b=$('ba'),r=b.querySelector('input');let user=false;const s=v=>{b.style.setProperty('--p',v+'%');r.value=v};r.addEventListener('input',()=>{user=true;s(r.value)});if(!calm){let done=false;seen(b,v=>{if(!v||done)return;done=true;const t0=performance.now();const a=n=>{if(user)return;const k=Math.min(1,(n-t0)/2600);s((50+40*Math.sin(k*Math.PI*2)*(1-k)).toFixed(1));if(k<1)requestAnimationFrame(a)};requestAnimationFrame(a)})}}
-// diafragma
-{const s=$('ap');s.innerHTML='<defs><clipPath id="ci"><circle cx="300" cy="300" r="298"/></clipPath></defs><g clip-path="url(#ci)"><image href="img/burger.jpg" width="600" height="600" preserveAspectRatio="xMidYMid slice"/><path id="bl" fill="#1f3bff" fill-rule="evenodd"/><path id="ln" stroke="#e4e2dd" stroke-width="7" fill="none"/></g>';
-const F=['f/22','f/16','f/11','f/8','f/5.6','f/4','f/2.8','f/2','f/1.4'];const set=v=>{const t=v/100,r=26+t*430,a=.35+t*1.15,Q=[0,1,2,3].map(i=>[300+r*Math.cos(a+i*PI/2),300+r*Math.sin(a+i*PI/2)]);$('bl').setAttribute('d','M-10-10H610V610H-10Z M'+Q.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')+'Z');$('ln').setAttribute('d',Q.map((q,i)=>{const n=Q[(i+1)%4],m=900/Math.hypot(n[0]-q[0],n[1]-q[1]);return`M${q[0]} ${q[1]}L${q[0]+(n[0]-q[0])*m} ${q[1]+(n[1]-q[1])*m}`}).join(''));$('fn').textContent=F[Math.min(8,t*9|0)]};
-const f=$('fr');f.oninput=()=>set(f.value);set(45)}
 }</script></body></html>
