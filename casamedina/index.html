@@ -142,15 +142,26 @@ nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;bac
 #tcl{background:#7cc3ee;color:#121212;font-family:Rubik,system-ui,sans-serif}
 #tcl img{display:block;width:100%;height:100%;object-fit:cover}
 #tcl h2,#tcl h3{margin:0;font-family:Rubik,system-ui,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.025em;text-wrap:balance}
-#tcl .v{position:relative;height:min(92svh,900px);min-height:560px;overflow:hidden}#tcl .v picture{position:absolute;inset:0}#tcl .v img{object-position:50% 0}
-#tcl .v h2{position:absolute;inset:clamp(76px,6vw,96px) 0 auto;padding:0 14px;text-align:center;font-size:clamp(46px,7vw,124px)}
+/* transición: el diafragma del logo se cierra en la boda y se abre en el potrero */
+#ob{position:relative;height:320vh;background:#121212}#ob .st{position:sticky;top:0;height:100vh;height:100lvh;min-height:560px;overflow:hidden;background:#121212}
+#ob .ph{position:absolute;inset:0;will-change:transform}#tcl #ob .ph img{position:absolute;inset:0;object-position:53% 50%}#tcl #ob #vc img{object-position:50% 0}#vc{visibility:hidden}
+#ir{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#ob h2,#ob .t1{position:absolute;inset:clamp(76px,6vw,96px) 0 auto;padding:0 14px;text-align:center;font-size:clamp(46px,7vw,124px)}
+#ob .t1{margin:0;color:#fff;font-weight:900;line-height:.98;letter-spacing:-.025em;text-wrap:balance;text-shadow:0 2px 30px #0006}#ob h2{opacity:0}
+#sh{position:absolute;left:50%;bottom:calc(100lvh - 100svh + 26px);transform:translateX(-50%);display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 24px 8px 8px;border:0;border-radius:99px;background:#121212;color:#fff;font:800 17px Rubik,system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+#sh i{width:48px;height:48px;border-radius:50%;background:#ffd000;box-shadow:inset 0 0 0 4px #121212,0 0 0 3px #ffd000;transition:transform .15s}#sh:hover i{transform:scale(.92)}#sh:active i{transform:scale(.78)}#sh:focus-visible{outline:4px solid #d9201a;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#ob{height:auto}#ob .st{position:relative}#va,#ob .t1,#sh,#ir{display:none}#vc{visibility:visible}#ob h2{opacity:1}}
 #tcl .d{display:grid}#tcl .a{background:#ffd000;padding:clamp(48px,6vw,96px) max(4vw,18px);display:grid;gap:22px;align-content:center;justify-items:start}
 #tcl .a img{width:clamp(96px,9vw,130px);height:auto;mix-blend-mode:multiply}#tcl .a h3{font-size:clamp(40px,5.4vw,84px)}#tcl .a p{margin:0;font-size:19px;max-width:32em}
 #tcl .go{margin-top:8px;border-radius:12px;font-family:inherit;font-weight:800;transition:background .2s}#tcl .go:hover{opacity:1;background:#d9201a}
 #tcl .r{display:grid;grid-template-rows:auto 1fr;background:#d9201a;color:#fff}#tcl .r h3{padding:clamp(28px,3vw,46px);font-size:clamp(34px,3.8vw,60px)}#tcl .r img{height:clamp(320px,44vw,640px)}
-@media(min-width:860px){#tcl .d{grid-template-columns:7fr 5fr}}@media(max-width:700px){#tcl .v img{object-position:40% 100%}#tcl .v h2{font-size:11.4vw;top:68px}}
+@media(min-width:860px){#tcl .d{grid-template-columns:7fr 5fr}}@media(max-width:700px){#tcl #ob #vc img{object-position:40% 100%}#ob h2,#ob .t1{font-size:11.4vw;top:68px}#ob{height:270vh}}
 </style>
-<section id="tcl" data-nav><div class="v"><picture><source media="(max-width:700px)" srcset="img/holstein.jpg"><img src="img/holsteins.jpg" alt="Dos vacas Holstein mirando a la cámara en un potrero de Boyacá" loading="lazy"></picture><h2 data-en="Make them turn and look">Haga que volteen a mirar</h2></div>
+<section id="tcl" data-nav><div id="ob"><div class="st"><div class="ph" id="va"><img src="img/prado.jpg" alt="Pareja de novios en un prado de Tibasosa, Boyacá, con las montañas al fondo" width="2025" height="1350" loading="lazy"></div>
+<div class="ph" id="vc"><picture><source media="(max-width:700px)" srcset="img/holstein.jpg"><img src="img/holsteins.jpg" alt="Dos vacas Holstein mirando a la cámara en un potrero de Boyacá" width="2200" height="1467" loading="lazy"></picture></div>
+<svg id="ir" aria-hidden="true"><path id="ib" fill="#121212" fill-rule="evenodd"/><path id="il" stroke="#fff" stroke-width="3" fill="none"/></svg>
+<p class="t1" id="t1" data-en="From the party to the working day">De la fiesta al trabajo</p><h2 id="t2" data-en="Make them turn and look">Haga que volteen a mirar</h2>
+<button type="button" id="sh"><i aria-hidden="true"></i><span id="s1" data-en="Take the shot">Dispare la cámara</span><span id="s2" hidden data-en="Back to the wedding">Volver a la boda</span></button></div></div>
 <div class="d"><div class="a"><img src="img/tcl.png" alt="" width="560" height="627"><h3>Tunja Creative Lab</h3>
 <p data-en="Photo, video and branding for companies in Tunja and Boyacá.">Foto, video y marca para empresas de Tunja y Boyacá.</p>
 <p data-en="Product photography, Reels, personal branding, identity and company events.">Foto de producto, Reels, marca personal, identidad y eventos de empresa.</p>
@@ -272,4 +283,25 @@ const ro=new ResizeObserver(lay);const go=()=>{ro.observe(c);lay()};(document.fo
 {[$('jh'),...document.querySelectorAll('.jg figure')].forEach((el,i)=>{if(calm||!('IntersectionObserver' in window)){el.classList.add('on');return}const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){el.style.transitionDelay=(i%2?.12:0)+'s';el.classList.add('on');o.disconnect()}},{threshold:.12});o.observe(el)})}
 // RAW contra editada
 {const b=$('ba'),r=b.querySelector('input');let user=false;const s=v=>{b.style.setProperty('--p',v+'%');r.value=v};r.addEventListener('input',()=>{user=true;s(r.value)});if(!calm){let done=false;seen(b,v=>{if(!v||done)return;done=true;const t0=performance.now();const a=n=>{if(user)return;const k=Math.min(1,(n-t0)/2600);s((50+40*Math.sin(k*Math.PI*2)*(1-k)).toFixed(1));if(k<1)requestAnimationFrame(a)};requestAnimationFrame(a)})}}
+// diafragma entre la boda y el potrero: lo mueve el scroll, el botón lo dispara y el puntero lo ladea
+if(!calm){const ob=$('ob'),st=ob.firstElementChild,A=$('va'),C=$('vc'),ia=A.querySelector('img'),ic=C.querySelector('img');let on=false,mx=0,my=0,tx=0,ty=0,last='',run=0;
+const sm=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;
+// punto de la foto (0 a 1) llevado a la pantalla con el recorte de object-fit
+const at=(im,w,h,u,v)=>{const W=im.naturalWidth||3,H=im.naturalHeight||2,k=Math.max(w/W,h/H),q=getComputedStyle(im).objectPosition.split(' ').map(x=>parseFloat(x)/100);return[(w-W*k)*q[0]+u*W*k,(h-H*k)*q[1]+v*H*k]};
+const draw=()=>{const w=st.clientWidth,h=st.clientHeight,p=cl(-ob.getBoundingClientRect().top/(ob.offsetHeight-h));mx+=(tx-mx)*.12;my+=(ty-my)*.12;
+const key=[p.toFixed(4),mx.toFixed(1),my.toFixed(1),w,h].join();if(key===last)return;last=key;
+const c=cl((p-.08)/.4),o=cl((p-.52)/.36),after=p>.5,k=after?o:1-c,nar=w<=700,a=at(ia,w,h,.53,.66),b=nar?at(ic,w,h,.2,.33):at(ic,w,h,.435,.3),m=sm(cl((p-.46)/.08));
+let x=mix(a[0],b[0],m),y=mix(a[1],b[1],m);const f=Math.pow(k,1.5);x+=mx*(1-f);y+=my*(1-f);
+const far=Math.hypot(Math.max(x,w-x),Math.max(y,h-y))/.86+6,R=k>=1?far:far*f,an=.5+(1-k)*1.5*(after?-1:1);
+C.style.visibility=after?'visible':'hidden';A.style.visibility=after?'hidden':'visible';
+A.style.transformOrigin=`${a[0]}px ${a[1]}px`;A.style.transform=`scale(${1+c*.5})`;C.style.transformOrigin=`${b[0]}px ${b[1]}px`;C.style.transform=`scale(${1+(1-sm(o))*.35})`;
+const Q=[0,1,2,3,4,5].map(i=>[x+R*Math.cos(an+i*PI/3),y+R*Math.sin(an+i*PI/3)]),B=w+h;
+if(k>=1){$('ib').setAttribute('d','');$('il').setAttribute('d','')}else{$('ib').setAttribute('d',`M0 0H${w}V${h}H0ZM`+Q.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')+'Z');
+$('il').setAttribute('d',Q.map((q,i)=>{const g=an+i*PI/3+2*PI/3;return`M${q[0].toFixed(1)} ${q[1].toFixed(1)}L${(q[0]+Math.cos(g)*B).toFixed(1)} ${(q[1]+Math.sin(g)*B).toFixed(1)}`}).join(''))}
+$('t1').style.opacity=1-cl((p-.1)/.12);$('t2').style.opacity=cl((p-.76)/.12);$('s1').hidden=after;$('s2').hidden=!after};
+const loop=()=>{if(!on)return;draw();requestAnimationFrame(loop)};seen(ob,v=>{if(v&&!on){on=true;loop()}else if(!v)on=false});
+[ia,ic].forEach(i=>i.addEventListener('load',()=>{last=''}));
+st.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=(e.clientX/innerWidth-.5)*160;ty=(e.clientY/innerHeight-.5)*120}});
+const stop=()=>{run++};['wheel','touchstart'].forEach(e=>addEventListener(e,stop,{passive:true}));
+$('sh').onclick=()=>{const id=++run,y0=scrollY,top=ob.getBoundingClientRect().top+scrollY,y1=$('s2').hidden?top+(ob.offsetHeight-st.clientHeight)*.94:top,t0=performance.now(),go=n=>{if(id!==run)return;const t=cl((n-t0)/1900);scrollTo({top:mix(y0,y1,sm(t)),behavior:'instant'});if(t<1)requestAnimationFrame(go)};requestAnimationFrame(go)};draw()}
 }</script></body></html>
