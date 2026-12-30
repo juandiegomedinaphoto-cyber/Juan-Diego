@@ -44,7 +44,7 @@ nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;bac
 .tabs button::before{content:"";position:absolute;top:0;left:0;width:0;height:4px;background:var(--v);transition:width .5s}
 .tabs [aria-pressed=true]{font-weight:700}.tabs [aria-pressed=true]::before{width:calc(100% - 20px)}
 </style>
-<nav aria-label="Principal"><a href="#casa">Casa Medina</a><div><a href="#origen" data-en="Origin">Origen</a><a href="#jdm" data-en="Brands">Marcas</a><a href="#tocar" data-en="Contact">Contacto</a><button id="lg" type="button" aria-label="Change language to English">EN</button></div></nav>
+<nav aria-label="Principal"><a href="#casa">Casa Medina</a><div><a href="#origen" data-en="Origin">Origen</a><a href="#p-jdm" data-en="Brands">Marcas</a><a href="#tocar" data-en="Contact">Contacto</a><button id="lg" type="button" aria-label="Change language to English">EN</button></div></nav>
 <main>
 <section id="casa" data-nav><h1><i>Casa</i> Medina</h1>
 <canvas id="m3" aria-label="Maqueta de bloques que se transforma según el uso de la casa" data-en-aria="Block model that transforms with each use of the house"></canvas>
@@ -103,8 +103,29 @@ nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;bac
 .jg figcaption{position:absolute;left:14px;bottom:12px;font:500 12px/1.2 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 1px 8px #000b}
 @media(max-width:859px){.jg .w,.jg .n{grid-column:span 12}.jg figure{height:auto;aspect-ratio:4/3}}
 </style>
+<style>
+/* pasillo: muro neutro de Casa Medina con una puerta por empresa. Separa un mundo del otro. */
+.hall{position:relative;height:270vh;background:#fff}.hall .st{position:sticky;top:0;height:100vh;height:100lvh;min-height:560px;overflow:hidden;background:#fff}
+.wl,.lf,.wo{position:absolute;inset:0}.wl,.lf{transform-origin:0 0}.lf{pointer-events:none}
+.wl::before{content:"";position:absolute;left:0;right:0;top:var(--fy);bottom:0;background:#e9e8e4;border-top:1.5px solid #0b0b0b}
+.wl h2{position:absolute;left:max(4vw,18px);right:max(4vw,18px);top:clamp(78px,7vw,104px);font-size:clamp(38px,5.6vw,88px)}
+.dr{position:absolute;padding:0;border:0;background:var(--dc);cursor:pointer;box-shadow:0 0 0 6px #fff,0 0 0 7.5px #0b0b0b;transition:filter .2s}.dr:hover{filter:brightness(.92)}.dr:focus-visible{outline:3px solid var(--v);outline-offset:12px}
+.dl{position:absolute;inset:0;background:var(--dc);display:grid;place-items:center;justify-items:center}.dl::after{content:"";position:absolute;right:9%;top:60%;width:max(8px,7%);aspect-ratio:1;border-radius:50%;background:var(--kn)}
+.dl img{width:62%;height:auto;margin-top:-46%}.dl .pl{background:#0b0b0b;padding:9%;width:74%}.dl .mu{mix-blend-mode:multiply;width:52%}
+.nm{position:absolute;text-align:center;font-size:clamp(13px,1.15vw,16px);line-height:1.3;color:#0b0b0b}.nm b{display:block;font-weight:700}
+.lz{position:absolute;opacity:0;background:var(--dc);clip-path:polygon(22% 0,78% 0,100% 100%,0 100%)}
+.wo{overflow:hidden;background:var(--wb)}#p-jdm{--wb:#0b0b0b}#p-raw{--wb:var(--f)}#p-tcl{--wb:#7cc3ee}
+.wi{position:absolute;inset:0;transform-origin:50% 50%}
+.wo .jh{height:100%;max-height:none;color:#fff}.wo .jc img{filter:none;mix-blend-mode:normal;width:min(420px,72vw)}.wo .jc{bottom:calc(100lvh - 100svh + clamp(28px,6vw,80px))}
+#p-raw .wi{display:grid;align-items:center;padding:56px max(4vw,18px) 0}
+#p-tcl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}#p-tcl .dl img{position:static;width:52%;height:auto;object-fit:contain}#p-tcl .dl .pl{width:74%}#p-tcl .dl .wh{width:62%}
+#p-tcl .wo h2{position:absolute;inset:clamp(76px,6vw,96px) 0 auto;margin:0;padding:0 14px;text-align:center;color:#121212;font:900 clamp(46px,7vw,124px)/.98 Rubik,system-ui,sans-serif;letter-spacing:-.025em;text-wrap:balance}
+#raw.band{padding-top:clamp(10px,2vw,30px)}
+@media(max-width:700px){.hall{height:240vh}#p-tcl .wo picture img{object-position:40% 100%}#p-tcl .wo h2{font-size:11.4vw;top:68px}}
+@media(prefers-reduced-motion:reduce){.hall{height:auto}.hall .st{position:relative;height:auto;overflow:visible}.wl{position:relative;height:100svh;min-height:560px}.wo{position:relative;height:94svh;min-height:520px}.lf{display:none}}
+</style>
+<section class="hall" id="p-jdm" data-nav data-b="jdm" data-n="0"><div class="st"><div class="wo"><figure class="jh" id="jh"><img src="img/jdm-espiral.jpg" alt="Novios vistos desde lo alto de una escalera en espiral" width="2400" height="1600"><div class="jc"><img src="img/org-jdm.png" alt="Juan Diego Medina Fotografía" width="480" height="194"><p class="lead" data-en="Weddings and celebrations through the eye of an architect: clean lines, intentional light and a cinematic pulse.">Bodas y celebraciones con mirada de arquitecto: líneas limpias, luz con intención y pulso cinematográfico.</p></div></figure></div></div></section>
 <section id="jdm" data-nav>
-<figure class="jh" id="jh"><img src="img/jdm-espiral.jpg" alt="Novios vistos desde lo alto de una escalera en espiral" width="2400" height="1600"><div class="jc"><img src="img/jdm.png" alt="Juan Diego Medina Fotografía" width="900" height="363"><p class="lead" data-en="Weddings and celebrations through the eye of an architect: clean lines, intentional light and a cinematic pulse.">Bodas y celebraciones con mirada de arquitecto: líneas limpias, luz con intención y pulso cinematográfico.</p></div></figure>
 <div class="jt"><h2 data-en="Light, line <i>and memory</i>">Luz, línea <i>y memoria</i></h2><div>
 <p style="font-size:19px" data-en="I was training as an architect when photography captured me, and architecture left me a way of seeing: line, light and space. I became a photographer of high-end weddings and events in Miami, and today I lead a group of creatives who work under my creative direction, in Colombia and the United States.">Me estaba formando como arquitecto cuando la fotografía me cautivó, y de la arquitectura me quedó la manera de mirar: la línea, la luz y el espacio. Me formé como fotógrafo de bodas y eventos de alto nivel en Miami, y hoy dirijo un grupo de creativos que trabajan bajo mi dirección creativa, en Colombia y Estados Unidos.</p>
 <p class="note" style="margin-top:14px" data-en="Juan Diego Medina, creative director">Juan Diego Medina, director creativo</p>
@@ -128,7 +149,8 @@ nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;bac
 .fig{display:flex;gap:clamp(24px,5vw,72px);flex-wrap:wrap}.fig b{display:block;font:800 clamp(52px,7vw,104px)/.85 "League Spartan",sans-serif;letter-spacing:-.05em}
 .ls{list-style:none;margin:26px 0 0;padding:0}.ls li{padding:12px 0;border-top:2px solid;font-weight:600}
 </style>
-<section id="raw" class="band" data-nav><h2 style="position:absolute;clip-path:inset(50%)">RAW ROOM</h2><canvas id="dots" role="img" aria-label="RAW ROOM, escrito con un punto por cada foto final" data-en-aria="RAW ROOM, written with one dot for each final photo"></canvas>
+<section class="hall" id="p-raw" data-nav data-b="raw" data-n="1"><div class="st"><div class="wo"><canvas id="dots" role="img" aria-label="RAW ROOM, escrito con un punto por cada foto final" data-en-aria="RAW ROOM, written with one dot for each final photo"></canvas></div></div></section>
+<section id="raw" class="band" data-nav><h2 style="position:absolute;clip-path:inset(50%)">RAW ROOM</h2>
 <div class="cols"><div><div class="fig" data-en="<div><b>23,042</b>final photos</div><div><b>77</b>galleries</div>"><div><b>23.042</b>fotos finales</div><div><b>77</b>galerías</div></div><p class="note" style="margin-top:16px;opacity:1" data-en="For studios in the United States, October to December 2026. Each dot above is one of those photos: touch them.">Para estudios de Estados Unidos, de octubre a diciembre de 2026. Cada punto de arriba es una de esas fotos: tócalas.</p></div>
 <div><p class="lead" style="font-weight:400" data-en="We are a post-production studio built for high-volume workflows, serving photography studios mainly in the United States.">Somos un estudio de posproducción especializado en flujos grandes de trabajo, al servicio de estudios de fotografía, sobre todo en Estados Unidos.</p>
 <p style="margin-top:22px" data-en="In three months we edited 77 galleries with 23,042 final photos. International studios trust our judgment, our editing and our curation: they hand us the culling, color and final look of their galleries, in their style and under their brand. Their clients receive a flawless gallery and never see who made it.">En tres meses editamos 77 galerías con 23.042 fotos finales. Estudios internacionales confían en nuestro criterio, nuestra edición y nuestra curaduría: nos delegan la selección, el color y la estética final de sus galerías, con su estilo y bajo su marca. Su cliente recibe una galería impecable y nunca ve quién la hizo.</p>
@@ -142,27 +164,14 @@ nav button{min-height:34px;padding:0 11px;border:1.5px solid;border-radius:0;bac
 #tcl{background:#7cc3ee;color:#121212;font-family:Rubik,system-ui,sans-serif}
 #tcl img{display:block;width:100%;height:100%;object-fit:cover}
 #tcl h2,#tcl h3{margin:0;font-family:Rubik,system-ui,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.025em;text-wrap:balance}
-/* transición: el diafragma del logo se cierra en la boda y se abre en el potrero */
-#ob{position:relative;height:320vh;background:#121212}#ob .st{position:sticky;top:0;height:100vh;height:100lvh;min-height:560px;overflow:hidden;background:#121212}
-#ob .ph{position:absolute;inset:0;will-change:transform}#tcl #ob .ph img{position:absolute;inset:0;object-position:53% 50%}#tcl #ob #vc img{object-position:50% 0}#vc{visibility:hidden}
-#ir{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#ob h2,#ob .t1{position:absolute;inset:clamp(76px,6vw,96px) 0 auto;padding:0 14px;text-align:center;font-size:clamp(46px,7vw,124px)}
-#ob .t1{margin:0;color:#fff;font-weight:900;line-height:.98;letter-spacing:-.025em;text-wrap:balance;text-shadow:0 2px 30px #0006}#ob h2{opacity:0}
-#sh{position:absolute;left:50%;bottom:calc(100lvh - 100svh + 26px);transform:translateX(-50%);display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 24px 8px 8px;border:0;border-radius:99px;background:#121212;color:#fff;font:800 17px Rubik,system-ui,sans-serif;white-space:nowrap;cursor:pointer}
-#sh i{width:48px;height:48px;border-radius:50%;background:#ffd000;box-shadow:inset 0 0 0 4px #121212,0 0 0 3px #ffd000;transition:transform .15s}#sh:hover i{transform:scale(.92)}#sh:active i{transform:scale(.78)}#sh:focus-visible{outline:4px solid #d9201a;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){#ob{height:auto}#ob .st{position:relative}#va,#ob .t1,#sh,#ir{display:none}#vc{visibility:visible}#ob h2{opacity:1}}
 #tcl .d{display:grid}#tcl .a{background:#ffd000;padding:clamp(48px,6vw,96px) max(4vw,18px);display:grid;gap:22px;align-content:center;justify-items:start}
 #tcl .a img{width:clamp(96px,9vw,130px);height:auto;mix-blend-mode:multiply}#tcl .a h3{font-size:clamp(40px,5.4vw,84px)}#tcl .a p{margin:0;font-size:19px;max-width:32em}
 #tcl .go{margin-top:8px;border-radius:12px;font-family:inherit;font-weight:800;transition:background .2s}#tcl .go:hover{opacity:1;background:#d9201a}
 #tcl .r{display:grid;grid-template-rows:auto 1fr;background:#d9201a;color:#fff}#tcl .r h3{padding:clamp(28px,3vw,46px);font-size:clamp(34px,3.8vw,60px)}#tcl .r img{height:clamp(320px,44vw,640px)}
-@media(min-width:860px){#tcl .d{grid-template-columns:7fr 5fr}}@media(max-width:700px){#tcl #ob #vc img{object-position:40% 100%}#ob h2,#ob .t1{font-size:11.4vw;top:68px}#ob{height:270vh}}
+@media(min-width:860px){#tcl .d{grid-template-columns:7fr 5fr}}
 </style>
-<section id="tcl" data-nav><div id="ob"><div class="st"><div class="ph" id="va"><img src="img/prado.jpg" alt="Pareja de novios en un prado de Tibasosa, Boyacá, con las montañas al fondo" width="2025" height="1350" loading="lazy"></div>
-<div class="ph" id="vc"><picture><source media="(max-width:700px)" srcset="img/holstein.jpg"><img src="img/holsteins.jpg" alt="Dos vacas Holstein mirando a la cámara en un potrero de Boyacá" width="2200" height="1467" loading="lazy"></picture></div>
-<svg id="ir" aria-hidden="true"><path id="ib" fill="#121212" fill-rule="evenodd"/><path id="il" stroke="#fff" stroke-width="3" fill="none"/></svg>
-<p class="t1" id="t1" data-en="From the party to the working day">De la fiesta al trabajo</p><h2 id="t2" data-en="Make them turn and look">Haga que volteen a mirar</h2>
-<button type="button" id="sh"><i aria-hidden="true"></i><span id="s1" data-en="Take the shot">Dispare la cámara</span><span id="s2" hidden data-en="Back to the wedding">Volver a la boda</span></button></div></div>
-<div class="d"><div class="a"><img src="img/tcl.png" alt="" width="560" height="627"><h3>Tunja Creative Lab</h3>
+<section class="hall" id="p-tcl" data-nav data-b="tcl" data-n="2"><div class="st"><div class="wo"><picture><source media="(max-width:700px)" srcset="img/holstein.jpg"><img src="img/holsteins.jpg" alt="Dos vacas Holstein mirando a la cámara en un potrero de Boyacá" width="2200" height="1467" loading="lazy"></picture><h2 data-en="Make them turn and look">Haga que volteen a mirar</h2></div></div></section>
+<section id="tcl" data-nav><div class="d"><div class="a"><img src="img/tcl.png" alt="" width="560" height="627"><h3>Tunja Creative Lab</h3>
 <p data-en="Photo, video and branding for companies in Tunja and Boyacá.">Foto, video y marca para empresas de Tunja y Boyacá.</p>
 <p data-en="Product photography, Reels, personal branding, identity and company events.">Foto de producto, Reels, marca personal, identidad y eventos de empresa.</p>
 <a class="go" href="https://juandiegomedinafotografia.com/tcl/" data-en="Go to Tunja Creative Lab">Ir a Tunja Creative Lab</a></div>
@@ -232,7 +241,7 @@ const GO={es:[['Me caso o celebro algo','Juan Diego Medina Fotografía','#fff','
 en:[['I am getting married or celebrating','Juan Diego Medina Fotografía','#fff','https://juandiegomedinafotografia.com'],['I run a photography studio','RAW ROOM','#ff0f7b','https://juandiegomedinafotografia.com/rawroom/'],['I have a brand or a company','Tunja Creative Lab','#ffd000','https://juandiegomedinafotografia.com/tcl/'],['I have a work of art or an idea','WhatsApp +57 322 627 4208','#ff6a48','https://wa.me/573226274208']]};
 const rG=()=>{$('go').innerHTML=GO[LG].map(g=>g[3]?`<a href="${g[3]}" style="--h:${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></a>`:`<div style="--h:${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></div>`).join('')};
 // barra según la marca
-const NV=document.querySelector('nav'),SC=[...document.querySelectorAll('[data-nav]')],CL={origen:'jdm',jdm:'jdm',raw:'raw',tcl:'tcl',tocar:'tocar'},nb=()=>{const e=SC.filter(x=>x.getBoundingClientRect().top<=57).pop();NV.dataset.s=e&&CL[e.id]||''};addEventListener('scroll',nb,{passive:true});nb();
+const NV=document.querySelector('nav'),SC=[...document.querySelectorAll('[data-nav]')],CL={origen:'jdm',jdm:'jdm',raw:'raw',tcl:'tcl',tocar:'tocar'},nb=()=>{const e=SC.filter(x=>x.getBoundingClientRect().top<=57).pop();NV.dataset.s=e&&(e.dataset.on||CL[e.id])||''};addEventListener('scroll',nb,{passive:true});nb();
 const seen=(el,f)=>{const o=new IntersectionObserver(e=>f(e[0].isIntersecting));o.observe(el)};
 // maqueta: 16 piezas, seis usos
 const A=.61,U=[
@@ -266,6 +275,11 @@ try{
  seen(cv,v=>vis=v);requestAnimationFrame(fr);
 }catch(e){console.error(e)}
 // idioma
+// muro con las tres puertas, repetido en cada pasillo
+const DR=[['jdm','Juan Diego Medina Fotografía','Bodas y celebraciones','Weddings and celebrations','#0b0b0b','#fff','<img class="wh" src="img/org-jdm.png" alt="">'],['raw','RAW ROOM','Posproducción','Post-production','#ff0f7b','#0b0b0b','<img class="pl" src="img/org-raw.png" alt="">'],['tcl','Tunja Creative Lab','Marcas y empresas','Brands and companies','#ffd000','#0b0b0b','<img class="mu" src="img/tcl.png" alt="">']];
+const HL=[...document.querySelectorAll('.hall')];HL.forEach((H,n)=>{const S=H.firstElementChild,W=S.firstElementChild;W.innerHTML=`<div class="wi">${W.innerHTML}</div>`;
+const w=document.createElement('div');w.className='wl';w.innerHTML='<h2 data-en="Three companies, <i>three doors</i>">Tres empresas, <i>tres puertas</i></h2>'+DR.map((d,i)=>`<span class="lz" style="--dc:${d[4]}"></span><button type="button" class="dr" data-i="${i}" style="--dc:${d[4]};--kn:${d[5]}" aria-label="Entrar a ${d[1]}" data-en-aria="Enter ${d[1]}"><span class="dl">${d[6]}</span></button><span class="nm"><b>${d[1]}</b><span data-en="${d[3]}">${d[2]}</span></span>`).join('');S.insertBefore(w,W);
+const l=document.createElement('div');l.className='lf';l.setAttribute('aria-hidden','true');l.innerHTML=`<div class="dl" style="inset:auto;transform-origin:0 50%;backface-visibility:hidden;--dc:${DR[n][4]};--kn:${DR[n][5]}">${DR[n][6]}</div>`;S.append(l)});
 const ST=[...document.querySelectorAll('[data-en]')];ST.forEach(e=>e.dataset.es=e.innerHTML);
 const SA=[...document.querySelectorAll('[data-en-aria]')];SA.forEach(e=>e.dataset.esAria=e.getAttribute('aria-label'));
 const setLang=l=>{LG=l;document.documentElement.lang=l;ST.forEach(e=>e.innerHTML=l=='en'?e.dataset.en:e.dataset.es);SA.forEach(e=>e.setAttribute('aria-label',l=='en'?e.dataset.enAria:e.dataset.esAria));rY();rS();rG();B.forEach((b,i)=>b.textContent=(l=='en'?UE:U)[i][0]);show(cur);const g=$('lg');g.textContent=l=='en'?'ES':'EN';g.setAttribute('aria-label',l=='en'?'Cambiar a español':'Change language to English');try{localStorage.setItem('cm-lang',l)}catch(e){}};
@@ -283,25 +297,20 @@ const ro=new ResizeObserver(lay);const go=()=>{ro.observe(c);lay()};(document.fo
 {[$('jh'),...document.querySelectorAll('.jg figure')].forEach((el,i)=>{if(calm||!('IntersectionObserver' in window)){el.classList.add('on');return}const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){el.style.transitionDelay=(i%2?.12:0)+'s';el.classList.add('on');o.disconnect()}},{threshold:.12});o.observe(el)})}
 // RAW contra editada
 {const b=$('ba'),r=b.querySelector('input');let user=false;const s=v=>{b.style.setProperty('--p',v+'%');r.value=v};r.addEventListener('input',()=>{user=true;s(r.value)});if(!calm){let done=false;seen(b,v=>{if(!v||done)return;done=true;const t0=performance.now();const a=n=>{if(user)return;const k=Math.min(1,(n-t0)/2600);s((50+40*Math.sin(k*Math.PI*2)*(1-k)).toFixed(1));if(k<1)requestAnimationFrame(a)};requestAnimationFrame(a)})}}
-// diafragma entre la boda y el potrero: lo mueve el scroll, el botón lo dispara y el puntero lo ladea
-if(!calm){const ob=$('ob'),st=ob.firstElementChild,A=$('va'),C=$('vc'),ia=A.querySelector('img'),ic=C.querySelector('img');let on=false,mx=0,my=0,tx=0,ty=0,last='',run=0;
-const sm=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;
-// punto de la foto (0 a 1) llevado a la pantalla con el recorte de object-fit
-const at=(im,w,h,u,v)=>{const W=im.naturalWidth||3,H=im.naturalHeight||2,k=Math.max(w/W,h/H),q=getComputedStyle(im).objectPosition.split(' ').map(x=>parseFloat(x)/100);return[(w-W*k)*q[0]+u*W*k,(h-H*k)*q[1]+v*H*k]};
-const draw=()=>{const w=st.clientWidth,h=st.clientHeight,p=cl(-ob.getBoundingClientRect().top/(ob.offsetHeight-h));mx+=(tx-mx)*.12;my+=(ty-my)*.12;
-const key=[p.toFixed(4),mx.toFixed(1),my.toFixed(1),w,h].join();if(key===last)return;last=key;
-const c=cl((p-.08)/.4),o=cl((p-.52)/.36),after=p>.5,k=after?o:1-c,nar=w<=700,a=at(ia,w,h,.53,.66),b=nar?at(ic,w,h,.2,.33):at(ic,w,h,.435,.3),m=sm(cl((p-.46)/.08));
-let x=mix(a[0],b[0],m),y=mix(a[1],b[1],m);const f=Math.pow(k,1.5);x+=mx*(1-f);y+=my*(1-f);
-const far=Math.hypot(Math.max(x,w-x),Math.max(y,h-y))/.86+6,R=k>=1?far:far*f,an=.5+(1-k)*1.5*(after?-1:1);
-C.style.visibility=after?'visible':'hidden';A.style.visibility=after?'hidden':'visible';
-A.style.transformOrigin=`${a[0]}px ${a[1]}px`;A.style.transform=`scale(${1+c*.5})`;C.style.transformOrigin=`${b[0]}px ${b[1]}px`;C.style.transform=`scale(${1+(1-sm(o))*.35})`;
-const Q=[0,1,2,3,4,5].map(i=>[x+R*Math.cos(an+i*PI/3),y+R*Math.sin(an+i*PI/3)]),B=w+h;
-if(k>=1){$('ib').setAttribute('d','');$('il').setAttribute('d','')}else{$('ib').setAttribute('d',`M0 0H${w}V${h}H0ZM`+Q.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')+'Z');
-$('il').setAttribute('d',Q.map((q,i)=>{const g=an+i*PI/3+2*PI/3;return`M${q[0].toFixed(1)} ${q[1].toFixed(1)}L${(q[0]+Math.cos(g)*B).toFixed(1)} ${(q[1]+Math.sin(g)*B).toFixed(1)}`}).join(''))}
-$('t1').style.opacity=1-cl((p-.1)/.12);$('t2').style.opacity=cl((p-.76)/.12);$('s1').hidden=after;$('s2').hidden=!after};
-const loop=()=>{if(!on)return;draw();requestAnimationFrame(loop)};seen(ob,v=>{if(v&&!on){on=true;loop()}else if(!v)on=false});
-[ia,ic].forEach(i=>i.addEventListener('load',()=>{last=''}));
-st.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=(e.clientX/innerWidth-.5)*160;ty=(e.clientY/innerHeight-.5)*120}});
-const stop=()=>{run++};['wheel','touchstart'].forEach(e=>addEventListener(e,stop,{passive:true}));
-$('sh').onclick=()=>{const id=++run,y0=scrollY,top=ob.getBoundingClientRect().top+scrollY,y1=$('s2').hidden?top+(ob.offsetHeight-st.clientHeight)*.94:top,t0=performance.now(),go=n=>{if(id!==run)return;const t=cl((n-t0)/1900);scrollTo({top:mix(y0,y1,sm(t)),behavior:'instant'});if(t<1)requestAnimationFrame(go)};requestAnimationFrame(go)};draw()}
+// puertas: bajar abre la hoja y entra. Tocar una puerta hace el recorrido solo
+{let run=0;const sm=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;['wheel','touchstart'].forEach(e=>addEventListener(e,()=>run++,{passive:true}));
+const play=n=>{const H=HL[n],top=H.getBoundingClientRect().top+scrollY,end=top+H.offsetHeight-H.firstElementChild.clientHeight;if(calm){H.querySelector('.wo').scrollIntoView();return}
+const id=++run,y0=Math.max(top,Math.min(end,scrollY)),t0=performance.now(),go=t=>{if(id!==run)return;const k=cl((t-t0)/2300);scrollTo({top:mix(y0,end,sm(k)),behavior:'instant'});if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)};
+HL.forEach((H,n)=>{const S=H.firstElementChild,W=S.querySelector('.wl'),O=S.querySelector('.wo'),I=S.querySelector('.wi'),L=S.querySelector('.lf'),l=L.firstElementChild,D=[...W.querySelectorAll('.dr')],N=[...W.querySelectorAll('.nm')],Z=[...W.querySelectorAll('.lz')];let g,on=false,last=-1;
+D.forEach((d,i)=>d.onclick=()=>play(i));
+const lay=()=>{const w=W.clientWidth,h=W.clientHeight,vh=Math.min(h,innerHeight),pad=w<700?18:w*.04,gp=w<700?20:Math.min(w*.07,110),dw=Math.min(vh*.225,(w-2*pad-2*gp)/3),dh=dw*2.15,fy=vh*(w<700?.64:.8);W.style.setProperty('--fy',fy+'px');
+D.forEach((d,i)=>{const x=w/2+(i-1)*(dw+gp)-dw/2;d.style.cssText+=`;left:${x}px;top:${fy-dh}px;width:${dw}px;height:${dh}px`;N[i].style.cssText=`left:${x-gp/2+3}px;width:${dw+gp-6}px;top:${fy+16}px`;Z[i].style.cssText+=`;left:${x-dw*.4}px;width:${dw*1.8}px;top:${fy}px;height:${vh*.13}px`});
+const x=w/2+(n-1)*(dw+gp)-dw/2;Object.assign(l.style,{left:x+'px',top:fy-dh+'px',width:dw+'px',height:dh+'px'});g={w,h,x,y:fy-dh,dw,dh};last=-1;draw()};
+const draw=()=>{if(!g||calm)return;const{w,h,x,y,dw,dh}=g,p=cl(-H.getBoundingClientRect().top/(H.offsetHeight-S.clientHeight));if(p===last)return;last=p;
+const op=sm(cl((p-.05)/.4)),e=sm(cl((p-.28)/.6)),M=Math.max(w/dw,h/dh)*1.03,s=Math.pow(M,e),u=(s-1)/(M-1),c=mix(x+dw/2,w/2,u),d=mix(y+dh/2,h/2,u),a=c-dw*s/2,b=d-dh*s/2,full=e>=1;
+const T=`translate(${a-x*s}px,${b-y*s}px) scale(${s})`;W.style.transform=T;L.style.transform=T;W.style.visibility=full?'hidden':'visible';L.style.visibility=full||op>=1?'hidden':'visible';
+O.style.visibility=op>0?'visible':'hidden';O.style.clipPath=full?'none':`inset(${Math.max(0,b)}px ${Math.max(0,w-a-dw*s)}px ${Math.max(0,h-b-dh*s)}px ${Math.max(0,a)}px)`;O.style.pointerEvents=full?'auto':'none';
+I.style.transform=full?'none':`translate(${(c-w/2)*(1-e)}px,${(d-h/2)*(1-e)}px) scale(${mix(Math.max(.42,dh/h),1,e)})`;l.style.transform=`perspective(${dw*4}px) rotateY(${op*94}deg)`;Z[n].style.opacity=n?op*(1-e):0;
+const o=p>.8?H.dataset.b:'';if(o!==(H.dataset.on||'')){H.dataset.on=o;nb()}};
+const loop=()=>{if(!on)return;draw();requestAnimationFrame(loop)};seen(H,v=>{if(v&&!on){on=true;loop()}else if(!v){on=false;last=-1;draw()}});new ResizeObserver(lay).observe(S);lay()})}
 }</script></body></html>
