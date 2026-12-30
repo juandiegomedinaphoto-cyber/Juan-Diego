@@ -17,7 +17,7 @@
 <meta property="og:locale" content="es_CO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://juandiegomedinafotografia.com/tcl/img/og-preview.jpg"><!--/og-->
-<meta name="claude:search" content="Sitio web de Tunja Creative Lab, productora de foto, video y marca para empresas en Tunja, Boyacá. Muestra trabajos de campo y gastronomía, servicios y un armador de producción que redacta el mensaje de WhatsApp. Colores vivos, letra gruesa redondeada y aretes de ganado como etiquetas. Parecido al sitio de una agencia creativa.">
+<meta name="claude:search" content="Sitio web de Tunja Creative Lab, productora de foto, video y marca para empresas en Tunja, Boyacá. Muestra un portafolio filtrable de proyectos (restaurantes, postres, hotel, marca personal, producto y eventos) con visor de fotos, servicios y un armador de producción que redacta el mensaje de WhatsApp. Colores vivos, letra gruesa redondeada y aretes de ganado como etiquetas. Parecido al sitio de una agencia creativa.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;800;900&display=swap">
 <style>
 /* Mundo: la finca a pleno sol. Cielo, vaca, arete amarillo, rojo de parrilla. */
@@ -58,16 +58,57 @@ p{margin:0;max-width:34em}img{display:block;width:100%;height:100%;object-fit:co
 <section id="esp"><div class="i"><img src="img/espaldas.jpg" alt="Dos vacas de espaldas"></div><div class="t"><h2>¿Le están dando la espalda a su marca?</h2><p>Su producto puede ser el mejor de Boyacá. Si la foto se ve como todas, la gente sigue de largo.</p><p>Nosotros hacemos la imagen que frena el dedo.</p></div></section>
 
 <style>
-#trabajo{background:var(--milk);padding:clamp(60px,8vw,120px) 0}#trabajo header{display:flex;flex-wrap:wrap;gap:16px 60px;align-items:end;justify-content:space-between;margin-bottom:34px}
-.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(18px,(100vw - 1240px)/2) 14px;scrollbar-width:thin}
-.car figure{margin:0;flex:none;scroll-snap-align:center;height:min(72vw,600px);position:relative}.car img{width:auto;max-width:86vw;border-radius:6px}
-.ctl{display:flex;gap:10px}.ctl button{width:52px;height:52px;border-radius:12px;border:0;background:var(--cow);color:#fff;font:900 22px Rubik;cursor:pointer}.ctl button:hover{background:var(--red)}
-.pj{padding:0 0 clamp(50px,6vw,84px)}.pj:last-child{padding:0}.pj .w{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-bottom:22px}.pj h3{font-size:clamp(26px,3.4vw,46px)}.pj h3+p{margin-top:8px}
-@media(max-width:600px){.pj .ctl{display:none}.pj .w{grid-template-columns:auto 1fr}}
+#trabajo{background:var(--milk);padding:clamp(60px,8vw,120px) 0 clamp(50px,7vw,100px)}
+#trabajo .hd{display:flex;flex-wrap:wrap;gap:18px 60px;align-items:end;justify-content:space-between;margin-bottom:28px}
+#trabajo .hd p{font-size:20px}
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.fl button{min-height:46px;padding:0 18px;border-radius:12px;border:0;background:#f1f1f1;color:var(--cow);font:500 16px Rubik;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.fl button span{font-size:13px;font-weight:800;background:#fff;border-radius:8px;padding:2px 7px}
+.fl button[aria-pressed=true]{background:var(--cow);color:#fff}.fl button[aria-pressed=true] span{background:var(--tag);color:var(--cow)}
+.fl button:hover{background:var(--tag);color:var(--cow)}
+.gr{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(150px,17vw,230px);grid-auto-flow:dense;gap:14px}
+.pc{position:relative;grid-column:span 4;grid-row:span 2;border:0;padding:0;margin:0;border-radius:8px;overflow:hidden;background:var(--cow);cursor:pointer;text-align:left;font:inherit;color:#fff;transition:opacity .35s,transform .35s}
+.pc.w{grid-column:span 8}.pc.t{grid-row:span 3}.pc.s{grid-column:span 4;grid-row:span 2}
+.pc img{position:absolute;inset:0;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
+.pc:hover img,.pc:focus-visible img{transform:scale(1.06)}
+.pc .tag{position:absolute;top:0;left:16px;z-index:2;font-size:20px;min-width:58px;padding:22px 10px 10px}
+.pc .tag::before{top:7px;width:9px;height:9px}
+.pc .lb{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:46px 18px 16px;background:linear-gradient(transparent,#000c);display:grid;gap:4px}
+.pc .lb b{font-weight:900;font-size:clamp(22px,2.3vw,34px);line-height:1;letter-spacing:-.02em}
+.pc .lb small{font-size:14px;font-weight:500;opacity:.9}
+.pc .n{position:absolute;right:14px;top:14px;z-index:2;background:#fffe;color:var(--cow);font-weight:800;font-size:13px;border-radius:999px;padding:6px 11px;display:flex;gap:6px;align-items:center}
+.pc.off{display:none}
+@media(max-width:900px){.gr{grid-template-columns:repeat(6,1fr);grid-auto-rows:150px}.pc,.pc.s{grid-column:span 3}.pc.w{grid-column:span 6}}
+@media(max-width:560px){.gr{grid-template-columns:1fr;grid-auto-rows:auto}.pc,.pc.s,.pc.w{grid-column:auto;grid-row:auto;aspect-ratio:4/3}.pc.t{aspect-ratio:4/5}}
+/* marquesina de clientes */
+.cl{background:var(--tag);overflow:hidden;padding:18px 0;border-block:3px solid var(--cow)}
+.cl div{display:flex;gap:46px;width:max-content;animation:mq 40s linear infinite;font-weight:900;font-size:clamp(22px,3vw,40px);letter-spacing:-.02em;white-space:nowrap}
+.cl span{display:inline-flex;align-items:center;gap:46px}.cl span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* visor */
+#vw{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#0b0b0b;color:#fff;overscroll-behavior:contain}
+#vw::backdrop{background:#000}
+#vw .tp{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;gap:16px;align-items:center;padding:14px clamp(14px,3vw,30px);background:linear-gradient(#000b,transparent)}
+#vw .tp .tag{font-size:18px;min-width:52px;padding:20px 8px 8px}#vw .tp .tag::before{top:6px;width:8px;height:8px}
+#vw h3{font-size:clamp(22px,3vw,38px)}#vw .tp p{font-size:15px;opacity:.85;max-width:none}
+#vw .x{margin-left:auto;flex:none}
+#vw .st{position:absolute;inset:0;display:grid;place-items:center;padding:96px clamp(10px,6vw,90px) 118px;touch-action:pan-y}
+#vw .st img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;transition:opacity .25s}
+#vw .ar{position:absolute;top:50%;z-index:3;transform:translateY(-50%)}#vw .pv{left:clamp(8px,2vw,24px)}#vw .nx{right:clamp(8px,2vw,24px)}
+#vw .ib{width:52px;height:52px;border-radius:12px;border:0;background:#fff;color:var(--cow);font:900 22px Rubik;cursor:pointer}
+#vw .ib:hover{background:var(--tag)}#vw .ib:focus-visible{outline-color:var(--tag)}
+#vw .th{position:absolute;bottom:0;left:0;right:0;z-index:3;display:flex;gap:8px;justify-content:center;padding:14px;overflow-x:auto}
+#vw .th button{flex:none;width:76px;height:56px;border-radius:6px;overflow:hidden;border:3px solid transparent;padding:0;background:#222;cursor:pointer;opacity:.55}
+#vw .th button[aria-current=true]{border-color:var(--tag);opacity:1}
+#vw .ct{position:absolute;right:clamp(14px,3vw,30px);bottom:84px;z-index:3;font-weight:800;font-size:14px;background:#fff;color:var(--cow);border-radius:999px;padding:5px 11px}
+@media(max-width:600px){#vw .ar{top:auto;bottom:82px;transform:none}#vw .st{padding:88px 8px 150px}#vw .ct{bottom:146px}}
 </style>
-<section id="trabajo"><header class="w"><h2>Del potrero a la parrilla</h2></header>
-<div class="pj"><div class="w"><span class="tag">01</span><div><h3>La finca</h3><p>Una ganadería contada por sus animales y por la gente que madruga con ellos.</p></div><div class="ctl"><button aria-label="Anterior">←</button><button aria-label="Siguiente">→</button></div></div><div class="car" tabindex="0" aria-label="Fotos de la finca" data-f="hato|criador|angus|abrazo|milktaxi|caballo|ternero|angus-campo"></div></div>
-<div class="pj"><div class="w"><span class="tag">02</span><div><h3>Taller al Barril, Bos Burger</h3><p>Producto y evento en la misma jornada: el humo, las manos y la hamburguesa final.</p></div><div class="ctl"><button aria-label="Anterior">←</button><button aria-label="Siguiente">→</button></div></div><div class="car" tabindex="0" aria-label="Fotos del Taller al Barril" data-f="burger|sal|taller-fuego|taller-pan|taller-mic|taller-duo"></div></div></section>
+<div class="cl" aria-label="Clientes"><div id="mq"></div></div>
+<section id="trabajo"><div class="w"><div class="hd"><h2>Trabajo</h2><p>Proyectos entregados. Toque uno para verlo completo.</p></div>
+<div class="fl" id="fl" role="group" aria-label="Filtrar proyectos"></div>
+<div class="gr" id="gr"></div></div></section>
+<dialog id="vw" aria-label="Proyecto"><div class="tp"><span class="tag" id="vt">01</span><div><h3 id="vh"></h3><p id="vp"></p></div><button class="ib x" id="vx" aria-label="Cerrar">✕</button></div>
+<div class="st" id="vs"><img id="vi" alt=""></div><button class="ib ar pv" id="vprev" aria-label="Foto anterior">←</button><button class="ib ar nx" id="vnext" aria-label="Foto siguiente">→</button><span class="ct" id="vc"></span><div class="th" id="vth"></div></dialog>
 
 <style>
 #hacemos{background:var(--red);color:#fff;padding:clamp(60px,8vw,120px) 0}#hacemos ul{list-style:none;padding:0;margin:clamp(30px,4vw,56px) 0 0}
@@ -119,10 +160,38 @@ footer{align-items:center;display:flex;flex-wrap:wrap;gap:6px 30px;justify-conte
 <div role="navigation" class="org" aria-label="Casa Medina Group" style="--oc:#ffd000"><a class="top" href="https://juandiegomedinafotografia.com/casamedina/"><span>By Casa Medina Group</span><img src="img/org-casa.png" alt="Casa Medina, Creative Holding" width="420" height="245"></a><ul><li><a href="https://juandiegomedinafotografia.com/"><img src="img/org-jdm.png" alt="Juan Diego Medina Fotografía" width="480" height="194"></a></li><li><a href="https://juandiegomedinafotografia.com/rawroom/"><img src="img/org-raw.png" alt="RAW ROOM" width="420" height="253"></a></li><li><a href="https://juandiegomedinafotografia.com/tcl/" aria-current="page"><img src="img/org-tcl.png" alt="Tunja Creative Lab" width="278" height="320"></a></li></ul></div><!--/org-->
 <script>{
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const ALT={hato:'Ganadero entre su hato Angus',criador:'Criador con un caballo bayo',angus:'Retrato de un Angus negro',abrazo:'Ganadero abrazando a su caballo',milktaxi:'Trabajadora con el equipo de leche',caballo:'Caballo castaño entre piedras',ternero:'Joven cargando un ternero','angus-campo':'Angus frente a las montañas',burger:'Hamburguesa bañada en salsa sobre piedras rojas',sal:'Sal cayendo sobre la carne en la plancha','taller-fuego':'Grupo alrededor del fuego','taller-pan':'Cocinero cortando pan','taller-mic':'Anfitrión de Bos Burger hablando al público','taller-duo':'Asistentes con delantal del taller'};
-document.querySelectorAll('.car').forEach(c=>{c.innerHTML=c.dataset.f.split('|').map(f=>`<figure><img src="img/${f}.jpg" alt="${ALT[f]}" loading="lazy"></figure>`).join('');
- const go=d=>c.scrollBy({left:d*c.clientWidth*.6,behavior:calm?'auto':'smooth'}),b=c.parentElement.querySelectorAll('.ctl button');b[0].onclick=()=>go(-1);b[1].onclick=()=>go(1);
- c.onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();go(e.key=='ArrowRight'?1:-1)}}});
+const P=[
+{n:'Café León',c:'gastro',d:'Un kiosko amarillo al filo de la montaña. Lugar, marca y dueño en la misma historia.',l:'w t',f:[['p/cafe-leon-1','El dueño de Café León en la puerta de su kiosko amarillo'],['p/cafe-leon-2','El kiosko de Café León frente al valle'],['p/cafe-leon-3','Panorámica del kiosko y sus mesas frente a las montañas'],['p/cafe-leon-4','El dueño sentado junto a las ventanas del kiosko'],['p/cafe-leon-6','Un café filtrado con el paisaje desenfocado detrás'],['p/cafe-leon-5','Letrero de Café León en la pared amarilla']]},
+{n:'Bos Burger',c:'gastro',d:'Carta, cocina y servicio: la comida y la gente que la hace.',l:'t',f:[['p/bos-2','Chef de Bos Burger sonriendo con una ensalada'],['p/bos-1','Pareja comiendo mientras la mesera sirve cerveza'],['p/bos-3','Ensalada de salmón vista desde arriba'],['p/bos-4','Carne en espada sobre la parrilla'],['p/bos-5','Cuatro cervezas frías sobre la barra']]},
+{n:'Andrea Pérez, Club Glowing',c:'marca',d:'Marca personal para una odontóloga: retrato, consultorio y una sonrisa que vende sola.',l:'',f:[['p/glowing-1','La odontóloga sonriendo bajo el logo de Glowing Grupo Dental'],['p/glowing-2','La odontóloga riendo con uniforme coral'],['p/glowing-3','La odontóloga en su consultorio con la pieza de mano'],['p/glowing-4','Retrato con flores desenfocadas en primer plano'],['p/glowing-5','La odontóloga en la recepción con flores']]},
+{n:'La Postrería',c:'gastro',d:'Postres que se antojan desde la foto: textura, corte y luz.',l:'',f:[['p/postreria-1','Tarta de queso vasca recién cortada'],['p/postreria-2','Porción de torta de chocolate'],['p/postreria-3','Helado servido con rodajas de lulo']]},
+{n:'Moon Bites',c:'prod',d:'Producto y local: el vaso, el bowl y los socios en su espacio.',l:'t',f:[['p/moon-1','Vaso de açaí con capas y crema de maní'],['p/moon-2','Bowl con cono, arándanos y crema de maní'],['p/moon-3','Los socios de Moon Bites bajo el neón del local'],['p/moon-4','Los socios en el mostrador del local']]},
+{n:'Hotel Cata',c:'hotel',d:'Habitaciones y espacios con su luz real, listos para reservas y redes.',l:'w',f:[['p/cata-1','Habitación con pared azul y techo de vigas'],['p/cata-2','Sala con ventana hacia los tejados y el bosque'],['p/cata-3','Buganvilla en el balcón del hotel']]},
+{n:'Amaru',c:'prod',d:'Portabebés en uso: producto real, familias reales.',l:'',f:[['p/amaru-1','Papá cargando a su bebé en un portabebé Amaru, en blanco y negro'],['p/amaru-2','Papá con su bebé en la mochila portabebé'],['p/amaru-3','Familia sentada en una banca, vista desde la puerta']]},
+{n:'Bos Burger y La Postrería en Mall Sogamoso Park',c:'event',d:'Cobertura de evento: el fuego, el equipo en cocina y el servicio.',l:'w',f:[['p/sogamoso-1','Carne sobre la parrilla entre llamas'],['p/sogamoso-2','El equipo de cocina emplatando bajo la carpa'],['p/sogamoso-3','Mesero con bebidas bajo una sombrilla']]},
+{n:'Partido Verde, cierre de campaña',c:'event',d:'Cobertura de un evento político masivo, con la energía de la gente.',l:'',f:[['p/verde-1','Simpatizantes celebrando en el cierre de campaña'],['p/verde-2','Candidato posando con una simpatizante']]},
+{n:'La finca',c:'campo',d:'Una ganadería contada por sus animales y por la gente que madruga con ellos.',l:'',f:[['hato','Ganadero entre su hato Angus'],['criador','Criador con un caballo bayo'],['angus','Retrato de un Angus negro'],['abrazo','Ganadero abrazando a su caballo'],['milktaxi','Trabajadora con el equipo de leche'],['caballo','Caballo castaño entre piedras'],['ternero','Joven cargando un ternero'],['angus-campo','Angus frente a las montañas']]},
+{n:'Taller al Barril, Bos Burger',c:'event',d:'Producto y evento en la misma jornada: el humo, las manos y la hamburguesa final.',l:'',f:[['burger','Hamburguesa bañada en salsa sobre piedras rojas'],['sal','Sal cayendo sobre la carne en la plancha'],['taller-fuego','Grupo alrededor del fuego'],['taller-pan','Cocinero cortando pan'],['taller-mic','Anfitrión de Bos Burger hablando al público'],['taller-duo','Asistentes con delantal del taller']]}];
+const CAT={todo:'Todo',gastro:'Gastronomía',marca:'Marca personal',prod:'Producto',hotel:'Hoteles',event:'Eventos',campo:'Campo'};
+const big=f=>`img/${f}.jpg`,sm=f=>f.startsWith('p/')?`img/${f}-t.jpg`:`img/${f}.jpg`,num=i=>String(i+1).padStart(2,'0');
+$('mq').innerHTML=(s=>s+s)(['Café León','Bos Burger','La Postrería','Hotel Cata','Moon Bites','Club Glowing','Amaru','Partido Verde','Mall Sogamoso Park'].map(t=>`<span>${t}</span>`).join(''));
+$('gr').innerHTML=P.map((p,i)=>`<button class="pc ${p.l}" data-c="${p.c}" data-i="${i}" aria-label="Ver ${p.n}, ${p.f.length} fotos"><img src="${sm(p.f[0][0])}" alt="" loading="lazy"><span class="tag">${num(i)}</span><span class="n">${p.f.length} fotos</span><span class="lb"><b>${p.n}</b><small>${CAT[p.c]}</small></span></button>`).join('');
+const cnt=c=>c=='todo'?P.length:P.filter(p=>p.c==c).length;
+$('fl').innerHTML=Object.keys(CAT).filter(c=>cnt(c)).map(c=>`<button data-c="${c}" aria-pressed="${c=='todo'}">${CAT[c]}<span>${cnt(c)}</span></button>`).join('');
+$('fl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;$('fl').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));
+ const run=()=>document.querySelectorAll('.pc').forEach(x=>x.classList.toggle('off',c!='todo'&&x.dataset.c!=c));document.startViewTransition&&!calm?document.startViewTransition(run):run()};
+const V=$('vw');let cp=0,ci=0;
+function show(i){const p=P[cp];ci=(i+p.f.length)%p.f.length;const [f,a]=p.f[ci];$('vi').style.opacity=0;const im=new Image();im.onload=()=>{$('vi').src=im.src;$('vi').alt=a;$('vi').style.opacity=1};im.src=big(f);
+ $('vc').textContent=`${ci+1} / ${p.f.length}`;$('vth').querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k==ci));
+ const n=p.f[(ci+1)%p.f.length][0];new Image().src=big(n)}
+function open(i,btn){cp=i;const p=P[i];$('vt').textContent=num(i);$('vh').textContent=p.n;$('vp').textContent=p.d;
+ $('vth').innerHTML=p.f.map(([f,a],k)=>`<button aria-label="Foto ${k+1}: ${a}"><img src="${sm(f)}" alt=""></button>`).join('');
+ $('vth').querySelectorAll('button').forEach((b,k)=>b.onclick=()=>show(k));V.showModal();show(0);V._from=btn}
+$('gr').onclick=e=>{const b=e.target.closest('.pc');if(b)open(+b.dataset.i,b)};
+$('vx').onclick=()=>V.close();V.addEventListener('close',()=>V._from?.focus());
+$('vprev').onclick=()=>show(ci-1);$('vnext').onclick=()=>show(ci+1);
+V.addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(ci+1);if(e.key=='ArrowLeft')show(ci-1)});
+let sx=null;$('vs').addEventListener('pointerdown',e=>sx=e.clientX);$('vs').addEventListener('pointerup',e=>{if(sx==null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>40)show(ci+(d<0?1:-1));else if(e.target==$('vs'))V.close()});
 $('sv').innerHTML=[['Foto de producto','Para carta, catálogo, tienda en línea y redes.'],['Reels','Grabación vertical y edición lista para publicar.'],['Marca personal','Retrato y contenido para quien da la cara por el negocio.'],['Identidad','Logo, color, letra y cómo se usan.'],['Eventos de empresa','Lanzamientos, talleres, ferias y encuentros de equipo.']].map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
 $('ps').innerHTML=[['Conversamos','Qué vende, a quién y dónde va a salir.'],['Le mandamos una idea','Referencias, lista de fotos y precio antes de empezar.'],['Producimos','En su negocio, en la finca o donde esté la historia.'],['Entregamos','Archivos en la medida de cada red y para imprenta.']].map(([a,b],i)=>`<li><span class="tag">${i+1}</span><span><b>${a}</b>${b}</span></li>`).join('');
 const op=(id,ty,a,on)=>$(id).innerHTML=a.map((t,i)=>`<label><input type="${ty}" name="${id}" id="${id}-${i}" value="${t}"${on==i?' checked':''}><span>${t}</span></label>`).join('');
