@@ -86,7 +86,7 @@ p{margin:0;max-width:34em}img{display:block;width:100%;height:100%;object-fit:co
 .cl span{display:inline-flex;align-items:center;gap:46px}.cl span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--red)}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* visor */
-#vw{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#0b0b0b;color:#fff;overscroll-behavior:contain}
+#vw{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#0b0b0b;color:#fff;overscroll-behavior:contain;overflow:hidden}
 #vw::backdrop{background:#000}
 html:has(#vw[open]){overflow:hidden}
 #vw .tp{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;gap:16px;align-items:center;padding:14px clamp(14px,3vw,30px);background:linear-gradient(#000b,transparent)}
@@ -183,7 +183,7 @@ $('fl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.da
  const run=()=>document.querySelectorAll('.pc').forEach(x=>x.classList.toggle('off',c!='todo'&&x.dataset.c!=c));document.startViewTransition&&!calm?document.startViewTransition(run):run()};
 const V=$('vw');let cp=0,ci=0;
 function show(i){const p=P[cp];ci=(i+p.f.length)%p.f.length;const [f,a]=p.f[ci];$('vi').style.opacity=0;const im=new Image();im.onload=()=>{$('vi').src=im.src;$('vi').alt=a;$('vi').style.opacity=1};im.src=big(f);
- $('vc').textContent=`${ci+1} / ${p.f.length}`;$('vth').querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-current',k==ci);if(k==ci){const t=$('vth');t.scrollTo({left:b.offsetLeft-(t.clientWidth-b.offsetWidth)/2,behavior:calm?'auto':'smooth'})}});
+ $('vc').textContent=`${ci+1} / ${p.f.length}`;$('vth').querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-current',k==ci);if(k==ci){const t=$('vth');t.scrollBy({left:b.getBoundingClientRect().left-t.getBoundingClientRect().left-(t.clientWidth-b.offsetWidth)/2,behavior:calm?'auto':'smooth'})}});
  const n=p.f[(ci+1)%p.f.length][0];new Image().src=big(n)}
 function open(i,btn){cp=i;const p=P[i];$('vt').textContent=num(i);$('vh').textContent=p.n;$('vp').textContent=p.d;
  $('vth').innerHTML=p.f.map(([f,a],k)=>`<button aria-label="Foto ${k+1}: ${a}"><img src="${sm(f)}" alt=""></button>`).join('');
